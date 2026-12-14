@@ -68,6 +68,10 @@ export default function AboutPage() {
       <div>
         <div className="eyebrow">{vi ? 'Chuyên môn' : 'Expertise'}</div>
         <ul className="profile-tags">{pick(expertise, language).map(x => <li key={x}>{x}</li>)}</ul>
+        {profile.sidePhoto && <figure className="profile-side-photo">
+          <img src={profile.sidePhoto.src} alt={pick(profile.sidePhoto.caption, language)} loading="lazy" />
+          <figcaption>{pick(profile.sidePhoto.caption, language)}</figcaption>
+        </figure>}
       </div>
       <div>
         <div className="eyebrow">{vi ? 'Học vấn' : 'Education'}</div>
@@ -76,6 +80,10 @@ export default function AboutPage() {
         <ul className="profile-points">{pick(education.honours, language).map(x => <li key={x}>{x}</li>)}</ul>
         <div className="eyebrow profile-subhead">{vi ? 'Chứng chỉ & giải thưởng' : 'Certificates & recognition'}</div>
         <ul className="profile-points">{pick(certificates, language).map(x => <li key={x}>{x}</li>)}</ul>
+        {profile.certificatesImage && <figure className="profile-side-photo profile-cert-photo">
+          <img src={profile.certificatesImage.src} alt={pick(profile.certificatesImage.caption, language)} loading="lazy" />
+          <figcaption>{pick(profile.certificatesImage.caption, language)}</figcaption>
+        </figure>}
       </div>
     </section>
 

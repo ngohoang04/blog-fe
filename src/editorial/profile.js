@@ -11,6 +11,16 @@ export const profile = {
   // Portrait served from /public. An image saved in Admin → Homepage Images
   // (profile) takes priority over this file.
   photo: '/images/ngo-thi-cuc-portrait.jpg',
+  // Photo shown under Expertise on About. Set to null to hide it.
+  // Certificates collage shown under Certificates & recognition on About.
+  certificatesImage: {
+    src: '/images/certificates-recognition.jpg',
+    caption: { en: 'From my Experience Portfolio (2026). Personal details blurred.', vi: 'Trích Experience Portfolio (2026). Thông tin cá nhân đã làm mờ.' },
+  },
+  sidePhoto: {
+    src: '/images/ngo-thi-cuc-graduation.jpg',
+    caption: { en: 'Graduation, International Joint Training Programme, Thuongmai University, November 2025. Photo: personal archive', vi: 'Lễ tốt nghiệp Chương trình đào tạo liên kết quốc tế, Đại học Thương mại, tháng 11/2025. Ảnh: tư liệu cá nhân' },
+  },
   location: { en: 'Hanoi, Vietnam', vi: 'Hà Nội, Việt Nam' },
   role: { en: 'Co-founder & COO, Run By Linh', vi: 'Đồng sáng lập & COO, Run By Linh' },
   disciplines: { en: 'International Business · Marketing & Operations · AI & Digital', vi: 'Kinh doanh quốc tế · Marketing & Vận hành · AI & Số hoá' },
