@@ -12,6 +12,11 @@ export const profile = {
   // (profile) takes priority over this file.
   photo: '/images/ngo-thi-cuc-portrait.jpg',
   // Photo shown under Expertise on About. Set to null to hide it.
+  // Certificates collage shown under Certificates & recognition on About.
+  certificatesImage: {
+    src: '/images/certificates-recognition.jpg',
+    caption: { en: 'Certificates and recognition, from my Experience Portfolio (2026). Personal details blurred.', vi: 'Chứng chỉ và ghi nhận, trích từ Experience Portfolio (2026). Thông tin cá nhân đã được làm mờ.' },
+  },
   sidePhoto: {
     src: '/images/ngo-thi-cuc-graduation.jpg',
     caption: { en: 'Graduation, International Joint Training Programme, Thuongmai University, November 2025. Photo: personal archive', vi: 'Lễ tốt nghiệp Chương trình đào tạo liên kết quốc tế, Đại học Thương mại, tháng 11/2025. Ảnh: tư liệu cá nhân' },
