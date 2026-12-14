@@ -6,7 +6,7 @@ export const profile = {
   initials: 'CN',
   // Portrait served from /public. An image saved in Admin → Homepage Images
   // (profile) takes priority over this file.
-  photo: '',
+  photo: '/images/ngo-thi-cuc-portrait.jpg',
   location: { en: 'Hanoi, Vietnam', vi: 'Hà Nội, Việt Nam' },
   role: { en: 'Co-founder & COO, Run By Linh Academy', vi: 'Đồng sáng lập & COO, Run By Linh Academy' },
   links: {
