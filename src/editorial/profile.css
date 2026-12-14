@@ -213,3 +213,20 @@
 .editorial-site .small-card{min-width:0}
 .editorial-site .case-card{min-width:0}
 @media(max-width:850px){.editorial-site .case-featured .case-media{min-height:0;height:0;padding-top:56.25%}}
+
+/* Class projects on phones and tablets: small thumbnail beside the title,
+   question / approach / outcome underneath, so covers never fill the screen. */
+@media(max-width:850px){
+.editorial-site .small-grid{grid-template-columns:1fr;gap:34px}
+.editorial-site .small-card{display:grid;grid-template-columns:150px 1fr;grid-template-rows:auto auto 1fr;column-gap:18px;align-items:start}
+.editorial-site .small-body{display:contents}
+.editorial-site .small-cover{grid-column:1;grid-row:1/3;padding-top:62%;box-shadow:0 8px 18px -14px rgba(23,25,29,.45)}
+.editorial-site .small-cover img{top:5px;left:5px;width:calc(100% - 10px);height:calc(100% - 10px)}
+.editorial-site .small-index{font-size:10px;padding:4px 7px}
+.editorial-site .small-course{grid-column:2;grid-row:1;font-size:9px;letter-spacing:1.1px}
+.editorial-site .small-card h3{grid-column:2;grid-row:2;font-size:20px;margin:8px 0 0}
+.editorial-site .small-card dl{grid-column:1/-1;grid-row:3;margin-top:16px}}
+@media(max-width:420px){
+.editorial-site .small-card{grid-template-columns:112px 1fr;column-gap:14px}
+.editorial-site .small-card h3{font-size:18px}
+.editorial-site .small-card dl>div{grid-template-columns:70px 1fr}}
