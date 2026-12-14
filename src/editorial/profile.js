@@ -108,6 +108,7 @@ export const projects = [
   {
     tag: { en: 'Operations · Entrepreneurship', vi: 'Vận hành · Khởi nghiệp' },
     slug: 'run-by-linh',
+    heroPosition: 'center 72%',
     image: '/images/projects/run-by-linh.jpg',
     title: { en: 'Building the operating system for Run By Linh', vi: 'Xây nền tảng vận hành cho Run By Linh' },
     meta: { en: 'Co-founder & COO · 2024 – present', vi: 'Đồng sáng lập & COO · 2024 – nay' },
@@ -118,6 +119,7 @@ export const projects = [
   {
     tag: { en: 'Media · Content', vi: 'Truyền thông · Nội dung' },
     slug: 'mctimes',
+    heroPosition: 'center 45%',
     image: '/images/projects/mctimes.jpg',
     title: { en: 'MCTimes: from finding a story to telling it well', vi: 'MCTimes: từ tìm câu chuyện đến kể cho hay' },
     meta: { en: 'Founder, Project Leader & Host · Oct 2023 – Feb 2024', vi: 'Sáng lập, trưởng dự án & MC · 10/2023 – 02/2024' },
@@ -128,6 +130,7 @@ export const projects = [
   {
     tag: { en: 'Market entry · Strategy', vi: 'Thâm nhập thị trường · Chiến lược' },
     slug: 'langfarm',
+    heroPosition: 'center 78%',
     image: '/images/projects/langfarm.jpg',
     title: { en: 'L’Angfarm artichoke tea: a French market-entry strategy', vi: 'Trà atiso L’Angfarm: chiến lược thâm nhập thị trường Pháp' },
     meta: { en: 'Team leader · Academic project with Université de Rouen Normandie · 2024', vi: 'Trưởng nhóm · Dự án học thuật cùng Université de Rouen Normandie · 2024' },
@@ -138,6 +141,7 @@ export const projects = [
   {
     tag: { en: 'Media · Market research', vi: 'Truyền thông · Nghiên cứu thị trường' },
     slug: 'vtvlive',
+    heroPosition: '15% 50%',
     image: '/images/projects/vtvlive.jpg',
     title: { en: 'VTVLive: content and international market research', vi: 'VTVLive: nội dung và nghiên cứu thị trường quốc tế' },
     meta: { en: 'Content Marketing Intern · Mar – Jun 2025', vi: 'Thực tập sinh Content Marketing · 03 – 06/2025' },
