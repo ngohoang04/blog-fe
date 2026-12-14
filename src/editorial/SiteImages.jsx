@@ -38,7 +38,18 @@ export function EditorialImage({ kind, ...props }) {
     onError={() => setFailed(true)} />;
 }
 
-export function EditorialImageCredit() {
+// The author's own portrait, if an editor saved one; null while the default
+// street photograph is in use.
+export function useCustomPortrait() {
   const images = useContext(ImageContext);
-  return images.profile === defaults.profile ? <figcaption>Hanoi, Vietnam · Photograph by Hieu Tran / Unsplash</figcaption> : null;
+  return images.profile !== defaults.profile ? images.profile : null;
+}
+
+const credits = {
+  hero: 'Photograph by Dinh Sam Vu / Unsplash',
+  profile: 'Hanoi, Vietnam · Photograph by Hieu Tran / Unsplash',
+};
+export function EditorialImageCredit({ kind = 'profile', as: Tag = 'figcaption', className }) {
+  const images = useContext(ImageContext);
+  return images[kind] === defaults[kind] ? <Tag className={className}>{credits[kind]}</Tag> : null;
 }
