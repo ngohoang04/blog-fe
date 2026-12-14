@@ -8,6 +8,7 @@ import AboutPage from './pages/AboutPage';
 import StoriesPage from './pages/StoriesPage';
 import StoryDetailPage from './pages/StoryDetailPage';
 import ProjectsPage from './pages/ProjectsPage';
+import ProjectDetailPage from './pages/ProjectDetailPage';
 import ContactPage from './pages/ContactPage';
 import LoginPage from './pages/admin/LoginPage';
 import Dashboard from './pages/admin/Dashboard';
@@ -53,6 +54,7 @@ function App() {
               <Route path="/stories" element={<StoriesPage />} />
               <Route path="/stories/:slug" element={<StoryDetailPage />} />
               <Route path="/projects" element={<ProjectsPage />} />
+              <Route path="/projects/:slug" element={<ProjectDetailPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/admin/login" element={<LoginPage />} />
               <Route path="/admin" element={<Dashboard />} />
