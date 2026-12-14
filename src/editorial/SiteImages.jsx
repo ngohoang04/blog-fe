@@ -38,6 +38,13 @@ export function EditorialImage({ kind, ...props }) {
     onError={() => setFailed(true)} />;
 }
 
+// The author's own portrait, if an editor saved one; null while the default
+// street photograph is in use.
+export function useCustomPortrait() {
+  const images = useContext(ImageContext);
+  return images.profile !== defaults.profile ? images.profile : null;
+}
+
 export function EditorialImageCredit() {
   const images = useContext(ImageContext);
   return images.profile === defaults.profile ? <figcaption>Hanoi, Vietnam · Photograph by Hieu Tran / Unsplash</figcaption> : null;
