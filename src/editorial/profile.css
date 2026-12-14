@@ -232,3 +232,7 @@
 .editorial-site .small-card dl>div{grid-template-columns:70px 1fr}}
 .editorial-site .detail-gallery figure.contain img{object-fit:contain;background:#F4F5F7}
 .editorial-site .detail-gallery img{height:420px}
+.editorial-site .detail-case-body .detail-question{font:italic 400 20px/1.55 var(--serif);color:var(--ocean);border-left:3px solid var(--blue,#245CE6);padding-left:18px}
+.editorial-site .detail-case-body .detail-question strong{font-style:normal}
+.editorial-site .detail-case-body ul.detail-findings{margin:6px 0 0;padding-left:20px}
+.editorial-site .detail-case-body ul.detail-findings li{font-size:15px;line-height:1.75;color:#4a5560;margin-bottom:8px}
