@@ -36,7 +36,7 @@ export default function ProjectDetailPage() {
       <p className="detail-meta">{t(project.meta)}</p>
     </header>
 
-    {project.image && <figure className="detail-hero"><img src={project.image} alt={t(project.title)} /></figure>}
+    {project.image && <figure className="detail-hero"><img src={project.image} alt={t(project.title)} style={project.heroPosition ? { objectPosition: project.heroPosition } : undefined} /></figure>}
 
     <div className="detail-intro">
       <div className="eyebrow">{vi ? 'Bối cảnh' : 'Context'}</div>
