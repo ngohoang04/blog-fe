@@ -25,10 +25,11 @@ export const profile = {
   role: { en: 'Co-founder & COO, Run By Linh', vi: 'Đồng sáng lập & COO, Run By Linh' },
   disciplines: { en: 'International Business · Marketing & Operations · AI & Digital', vi: 'Kinh doanh quốc tế · Marketing & Vận hành · AI & Số hoá' },
   links: {
-    email: '',
+    email: 'ngocuc.mail@gmail.com',
+    phone: '0988964235',
     linkedin: '',
     instagram: '',
-    facebook: '',
+    facebook: 'https://www.facebook.com/share/183WqknAvd/',
   },
 };
 
@@ -59,6 +60,19 @@ export const experience = [
     },
   },
   {
+    period: { en: 'Oct 2022 – Dec 2025', vi: '10/2022 – 12/2025' },
+    org: 'EC Inspride',
+    role: { en: 'Remote Marketing & Sales Associate', vi: 'Marketing & Sales (làm việc từ xa)' },
+    detail: {
+      en: 'Planned and ran seasonal campaigns for a CEFR-standard English centre, created content, advised prospective students through enrolment and reported on campaign performance.',
+      vi: 'Lập kế hoạch và triển khai các chiến dịch theo mùa cho trung tâm tiếng Anh chuẩn CEFR, sản xuất nội dung, tư vấn học viên đến khi đăng ký và báo cáo hiệu quả chiến dịch.',
+    },
+    points: {
+      en: ['Managed and created content for 5+ Facebook groups with 10,000+ members'],
+      vi: ['Quản lý và lên nội dung cho hơn 5 group Facebook với hơn 10.000 thành viên'],
+    },
+  },
+  {
     period: { en: 'Mar – Jun 2025', vi: '03 – 06/2025' },
     org: { en: 'VTVLive · Vietnam Television', vi: 'VTVLive · Đài Truyền hình Việt Nam' },
     role: { en: 'Content Marketing Intern, Digital Service Center', vi: 'Thực tập sinh Content Marketing, Trung tâm Dịch vụ Số' },
@@ -69,19 +83,6 @@ export const experience = [
     points: {
       en: ['Internship evaluation 17/20, the highest in the major'],
       vi: ['Điểm đánh giá thực tập 17/20, cao nhất chuyên ngành'],
-    },
-  },
-  {
-    period: { en: 'Oct 2022 – Dec 2025', vi: '10/2022 – 12/2025' },
-    org: 'EC Inspride',
-    role: { en: 'Remote Marketing & Sales Associate', vi: 'Marketing & Sales (làm việc từ xa)' },
-    detail: {
-      en: 'Planned and ran seasonal campaigns for a CEFR-standard English centre, created content, advised prospective students through enrolment and reported on campaign performance.',
-      vi: 'Lập kế hoạch và triển khai các chiến dịch theo mùa cho trung tâm tiếng Anh chuẩn CEFR, sản xuất nội dung, tư vấn học viên đến khi đăng ký và báo cáo hiệu quả chiến dịch.',
-    },
-    points: {
-      en: ['Managed and grew two Facebook communities with 10,000+ members'],
-      vi: ['Quản lý và phát triển hai cộng đồng Facebook với hơn 10.000 thành viên'],
     },
   },
   {
@@ -166,8 +167,8 @@ export const projects = [
     title: { en: 'EC Inspride: three years across the full funnel', vi: 'EC Inspride: ba năm đi trọn phễu khách hàng' },
     meta: { en: 'Remote Marketing & Sales Associate · Oct 2022 – Dec 2025', vi: 'Marketing & Sales (làm việc từ xa) · 10/2022 – 12/2025' },
     challenge: { en: 'Help a CEFR-standard English centre reach students and working professionals online, then turn their interest into enrolments.', vi: 'Giúp một trung tâm tiếng Anh chuẩn CEFR tiếp cận học sinh, sinh viên và người đi làm trên mạng, rồi biến sự quan tâm thành đăng ký học.' },
-    work: { en: 'Planned seasonal campaigns, created content, managed two Facebook communities, advised prospective students through enrolment and reported on what worked.', vi: 'Lên kế hoạch chiến dịch theo mùa, sản xuất nội dung, quản lý hai cộng đồng Facebook, tư vấn học viên đến khi đăng ký và báo cáo hiệu quả.' },
-    results: [['10,000+', { en: 'community members', vi: 'thành viên cộng đồng' }], ['2', { en: 'Facebook communities', vi: 'cộng đồng Facebook' }], ['3+ yrs', { en: 'marketing & sales', vi: 'marketing & bán hàng' }]],
+    work: { en: 'Planned seasonal campaigns, created content, managed and wrote for 5+ Facebook groups, advised prospective students through enrolment and reported on what worked.', vi: 'Lên kế hoạch chiến dịch theo mùa, sản xuất nội dung, quản lý và lên bài cho hơn 5 group Facebook, tư vấn học viên đến khi đăng ký và báo cáo hiệu quả.' },
+    results: [['10,000+', { en: 'community members', vi: 'thành viên cộng đồng' }], ['5+', { en: 'Facebook groups', vi: 'group Facebook' }], ['3+ yrs', { en: 'marketing & sales', vi: 'marketing & bán hàng' }]],
   },
   {
     slug: 'advisory',

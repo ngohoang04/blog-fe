@@ -109,14 +109,14 @@ export const projectDetails = {
     stepsTitle: { en: 'The full funnel I worked across', vi: 'Trọn phễu khách hàng mình đã làm' },
     steps: [
       { label: { en: 'Awareness & content', vi: 'Nhận biết & nội dung' }, text: { en: 'Created posts, articles and multimedia content to promote programmes and build brand awareness.', vi: 'Viết bài, sản xuất nội dung đa phương tiện để giới thiệu khoá học và xây dựng nhận diện thương hiệu.' } },
-      { label: { en: 'Community', vi: 'Cộng đồng' }, text: { en: 'Kept two Facebook learning communities active and helpful, so prospective students had a reason to stay.', vi: 'Giữ hai cộng đồng học tập trên Facebook luôn sôi nổi và hữu ích, để người quan tâm có lý do ở lại.' } },
+      { label: { en: 'Community', vi: 'Cộng đồng' }, text: { en: 'Kept 5+ Facebook learning groups active and helpful, so prospective students had a reason to stay.', vi: 'Giữ hơn 5 group học tập trên Facebook luôn sôi nổi và hữu ích, để người quan tâm có lý do ở lại.' } },
       { label: { en: 'Consultation', vi: 'Tư vấn' }, text: { en: 'Answered enquiries and advised prospective students on the course that fitted their level and goals.', vi: 'Trả lời câu hỏi và tư vấn cho học viên tiềm năng khoá học phù hợp với trình độ và mục tiêu.' } },
       { label: { en: 'Conversion', vi: 'Chuyển đổi' }, text: { en: 'Guided leads through the enrolment journey, from first message to sign-up, to support conversion and revenue.', vi: 'Đồng hành cùng khách hàng tiềm năng qua cả hành trình đăng ký, từ tin nhắn đầu tiên đến khi đóng học phí.' } },
     ],
     pillarsTitle: { en: 'Main areas of work', vi: 'Các mảng việc chính' },
     pillars: [
       { title: { en: 'Seasonal campaigns', vi: 'Chiến dịch theo mùa' }, motto: { en: 'Planned and ran integrated campaigns for Back to School, Tết, International Women’s Day and national holidays.', vi: 'Lên kế hoạch và triển khai chiến dịch tích hợp cho mùa tựu trường, Tết, Quốc tế Phụ nữ và các ngày lễ.' } },
-      { title: { en: 'Community management', vi: 'Quản lý cộng đồng' }, motto: { en: 'Managed and grew two Facebook communities to 10,000+ combined members, keeping engagement healthy.', vi: 'Quản lý và phát triển hai cộng đồng Facebook lên hơn 10.000 thành viên, giữ tương tác đều và lành mạnh.' } },
+      { title: { en: 'Community management', vi: 'Quản lý cộng đồng' }, motto: { en: 'Managed and created content for 5+ Facebook groups with 10,000+ combined members, keeping engagement healthy.', vi: 'Quản lý và lên bài cho hơn 5 group Facebook với tổng hơn 10.000 thành viên, giữ tương tác đều và lành mạnh.' } },
       { title: { en: 'Content & brand', vi: 'Nội dung & thương hiệu' }, motto: { en: 'Wrote and produced content that promoted programmes, strengthened the brand and nurtured prospective students.', vi: 'Viết và sản xuất nội dung giới thiệu chương trình, củng cố thương hiệu và nuôi dưỡng học viên tiềm năng.' } },
       { title: { en: 'Performance reporting', vi: 'Báo cáo hiệu quả' }, motto: { en: 'Tracked campaign results and prepared reports, using the insights to improve the next campaign.', vi: 'Theo dõi kết quả chiến dịch, làm báo cáo và dùng các insight đó để cải thiện chiến dịch tiếp theo.' } },
     ],
@@ -148,7 +148,7 @@ export const projectDetails = {
         analysis: { en: 'Planned fanpage pillars around daily class life, test results, teacher and student feedback, centre events and celebrating top students, plus short scripted videos for each course and student testimonial videos.', vi: 'Lên các trụ cột fanpage xoay quanh đời sống lớp học hằng ngày, điểm số, nhận xét của giáo viên và học viên, sự kiện của trung tâm và tôn vinh học viên điểm cao, kèm kịch bản video ngắn cho từng khoá và video học viên chia sẻ.' },
       },
     ],
-    impact: [['10,000+', { en: 'combined community members', vi: 'thành viên trong hai cộng đồng' }], ['2', { en: 'Facebook communities managed', vi: 'cộng đồng Facebook quản lý' }], ['3+', { en: 'years in marketing & sales', vi: 'năm làm marketing & bán hàng' }]],
+    impact: [['10,000+', { en: 'combined community members', vi: 'thành viên trong các group' }], ['5+', { en: 'Facebook groups managed', vi: 'group Facebook quản lý' }], ['3+', { en: 'years in marketing & sales', vi: 'năm làm marketing & bán hàng' }]],
     gallery: [
       { src: '/images/projects/detail/eci-cover.jpg', wide: true, caption: { en: 'Fanpage cover: the two-stage CEFR path, from foundations to exam prep. Source: EC Inspride fanpage', vi: 'Ảnh bìa fanpage: lộ trình CEFR hai giai đoạn, từ nền tảng đến luyện thi. Nguồn: fanpage EC Inspride' } },
       { src: '/images/projects/detail/eci-summer.jpg', caption: { en: 'Summer enrolment campaign. Source: EC Inspride fanpage', vi: 'Chiến dịch tuyển sinh mùa hè. Nguồn: fanpage EC Inspride' } },
