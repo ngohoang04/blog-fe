@@ -61,7 +61,7 @@ export default function ProjectDetailPage() {
 
     {detail.pillars && <section className="detail-section">
       <h2>{t(detail.pillarsTitle)}</h2>
-      <div className={`detail-pillars cols-${Math.min(detail.pillars.length, 4)}`}>
+      <div className={`detail-pillars cols-${detail.pillars.length === 4 ? 4 : 3}`}>
         {detail.pillars.map((pillar, i) => <div key={i} className="detail-pillar">
           <h3>{t(pillar.title)}</h3>
           <p className="detail-motto">{t(pillar.motto)}</p>
@@ -90,7 +90,7 @@ export default function ProjectDetailPage() {
     {detail.gallery?.length > 0 && <section className="detail-section">
       <h2>{vi ? 'Hình ảnh' : 'In pictures'}</h2>
       <div className="detail-gallery">
-        {detail.gallery.map(img => <figure key={img.src} className={img.wide ? 'wide' : ''}>
+        {detail.gallery.map(img => <figure key={img.src} className={`${img.wide ? 'wide' : ''}${img.contain ? ' contain' : ''}`}>
           <img src={img.src} alt={t(img.caption)} loading="lazy" />
           <figcaption>{t(img.caption)}</figcaption>
         </figure>)}

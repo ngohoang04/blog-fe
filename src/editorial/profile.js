@@ -120,7 +120,7 @@ export const projects = [
     slug: 'mctimes',
     image: '/images/projects/mctimes.jpg',
     title: { en: 'MCTimes: from finding a story to telling it well', vi: 'MCTimes: từ tìm câu chuyện đến kể cho hay' },
-    meta: { en: 'Founder & Chief Editor · 2023', vi: 'Sáng lập & Tổng biên tập · 2023' },
+    meta: { en: 'Founder, Project Leader & Host · Oct 2023 – Feb 2024', vi: 'Sáng lập, trưởng dự án & MC · 10/2023 – 02/2024' },
     challenge: { en: 'Make student media people actually watch, without giving up accuracy.', vi: 'Làm truyền thông sinh viên mà người xem thật sự quan tâm, nhưng vẫn giữ sự chính xác.' },
     work: { en: 'Set up a six-step production framework (story selection, research, script, production, two-person editorial review, publish and track) and led the content team.', vi: 'Thiết lập quy trình sản xuất sáu bước (chọn chủ đề, nghiên cứu, kịch bản, sản xuất, duyệt nội dung hai lớp, đăng và theo dõi) và dẫn dắt nhóm nội dung.' },
     results: [['20K+', { en: 'peak reach', vi: 'tiếp cận cao nhất' }], ['+52%', { en: 'page growth', vi: 'tăng trưởng trang' }], ['~500', { en: 'club sign-ups', vi: 'đăng ký CLB' }]],
