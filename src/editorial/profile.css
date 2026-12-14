@@ -230,3 +230,5 @@
 .editorial-site .small-card{grid-template-columns:112px 1fr;column-gap:14px}
 .editorial-site .small-card h3{font-size:18px}
 .editorial-site .small-card dl>div{grid-template-columns:70px 1fr}}
+.editorial-site .detail-gallery figure.contain img{object-fit:contain;background:#F4F5F7}
+.editorial-site .detail-gallery img{height:420px}
