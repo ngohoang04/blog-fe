@@ -152,6 +152,7 @@ export const projects = [
   {
     tag: { en: 'Marketing · Sales · Community', vi: 'Marketing · Bán hàng · Cộng đồng' },
     slug: 'ec-inspride',
+    image: '/images/projects/ec-inspride.jpg',
     title: { en: 'EC Inspride: three years across the full funnel', vi: 'EC Inspride: ba năm đi trọn phễu khách hàng' },
     meta: { en: 'Remote Marketing & Sales Associate · Oct 2022 – Dec 2025', vi: 'Marketing & Sales (làm việc từ xa) · 10/2022 – 12/2025' },
     challenge: { en: 'Help a CEFR-standard English centre reach students and working professionals online, then turn their interest into enrolments.', vi: 'Giúp một trung tâm tiếng Anh chuẩn CEFR tiếp cận học sinh, sinh viên và người đi làm trên mạng, rồi biến sự quan tâm thành đăng ký học.' },
