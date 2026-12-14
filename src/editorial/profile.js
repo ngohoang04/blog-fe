@@ -59,19 +59,6 @@ export const experience = [
     },
   },
   {
-    period: { en: 'Mar – Jun 2025', vi: '03 – 06/2025' },
-    org: { en: 'VTVLive · Vietnam Television', vi: 'VTVLive · Đài Truyền hình Việt Nam' },
-    role: { en: 'Content Marketing Intern, Digital Service Center', vi: 'Thực tập sinh Content Marketing, Trung tâm Dịch vụ Số' },
-    detail: {
-      en: 'Created content for Facebook, TikTok and YouTube across livestreaming, eSports and interactive programmes; supported livestreams, media campaigns and KOL collaborations; researched international markets and contributed to market-entry strategies for interactive TV technology.',
-      vi: 'Sản xuất nội dung Facebook, TikTok, YouTube cho các chương trình livestream, eSports và truyền hình tương tác; hỗ trợ livestream, chiến dịch truyền thông và hợp tác KOL; nghiên cứu thị trường quốc tế và đóng góp chiến lược thâm nhập thị trường cho công nghệ truyền hình tương tác.',
-    },
-    points: {
-      en: ['Internship evaluation 17/20, the highest in the major'],
-      vi: ['Điểm đánh giá thực tập 17/20, cao nhất chuyên ngành'],
-    },
-  },
-  {
     period: { en: 'Oct 2022 – Dec 2025', vi: '10/2022 – 12/2025' },
     org: 'EC Inspride',
     role: { en: 'Remote Marketing & Sales Associate', vi: 'Marketing & Sales (làm việc từ xa)' },
@@ -82,6 +69,19 @@ export const experience = [
     points: {
       en: ['Managed and created content for 5+ Facebook groups with 10,000+ members'],
       vi: ['Quản lý và lên nội dung cho hơn 5 group Facebook với hơn 10.000 thành viên'],
+    },
+  },
+  {
+    period: { en: 'Mar – Jun 2025', vi: '03 – 06/2025' },
+    org: { en: 'VTVLive · Vietnam Television', vi: 'VTVLive · Đài Truyền hình Việt Nam' },
+    role: { en: 'Content Marketing Intern, Digital Service Center', vi: 'Thực tập sinh Content Marketing, Trung tâm Dịch vụ Số' },
+    detail: {
+      en: 'Created content for Facebook, TikTok and YouTube across livestreaming, eSports and interactive programmes; supported livestreams, media campaigns and KOL collaborations; researched international markets and contributed to market-entry strategies for interactive TV technology.',
+      vi: 'Sản xuất nội dung Facebook, TikTok, YouTube cho các chương trình livestream, eSports và truyền hình tương tác; hỗ trợ livestream, chiến dịch truyền thông và hợp tác KOL; nghiên cứu thị trường quốc tế và đóng góp chiến lược thâm nhập thị trường cho công nghệ truyền hình tương tác.',
+    },
+    points: {
+      en: ['Internship evaluation 17/20, the highest in the major'],
+      vi: ['Điểm đánh giá thực tập 17/20, cao nhất chuyên ngành'],
     },
   },
   {
