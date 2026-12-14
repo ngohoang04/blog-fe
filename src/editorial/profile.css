@@ -240,3 +240,8 @@
 .editorial-site .detail-gallery{align-items:start}
 .editorial-site .detail-gallery img,.editorial-site .detail-gallery figure.wide img{height:auto;max-height:560px;object-fit:contain;background:#F4F5F7}
 @media(max-width:520px){.editorial-site .detail-gallery img{height:auto}}
+
+/* Hero: never crop. Show the whole photo at its own aspect ratio. */
+.editorial-site .detail-hero{height:auto;overflow:visible;background:#F4F5F7;display:flex;justify-content:center}
+.editorial-site .detail-hero img{width:100%;height:auto;max-height:620px;object-fit:contain}
+@media(max-width:850px){.editorial-site .detail-hero{height:auto}.editorial-site .detail-hero img{max-height:none}}
