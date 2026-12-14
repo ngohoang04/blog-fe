@@ -1,0 +1,118 @@
+// Detail pages for the main case studies (/projects/:slug).
+// Content follows the author's Experience Portfolio (2026). Keep it factual:
+// L'Angfarm is a hypothetical class project, and advisory clients stay anonymous.
+
+export const projectDetails = {
+  'run-by-linh': {
+    intro: {
+      en: 'Run By Linh is a marketing training and consulting company serving students, working professionals, business owners and companies. When it launched in April 2024, I was one of its earliest students. I noticed things that could be improved, from how services were structured and communicated to how marketing and operations were run, and shared practical suggestions with the founder. That conversation led to an invitation to join as Co-founder and COO, responsible for business development and operations, and as a shareholder.',
+      vi: 'Run By Linh là công ty đào tạo và tư vấn marketing cho sinh viên, người đi làm, chủ doanh nghiệp và doanh nghiệp. Khi ra mắt vào tháng 4/2024, mình là một trong những học viên đầu tiên. Mình nhận ra nhiều điểm có thể cải thiện, từ cách cấu trúc và truyền thông dịch vụ đến cách vận hành marketing, và chia sẻ đề xuất cụ thể với founder. Cuộc trò chuyện đó dẫn đến lời mời tham gia với vai trò Đồng sáng lập kiêm COO, phụ trách phát triển kinh doanh, vận hành, và trở thành cổ đông.',
+    },
+    stepsTitle: { en: 'A case I am proud of', vi: 'Một tình huống mình tự hào' },
+    steps: [
+      { label: { en: 'The problem', vi: 'Vấn đề' }, text: { en: 'Operations were manual and time-consuming, information was scattered across different tools, and teams lacked clear workflows and ownership.', vi: 'Vận hành thủ công và tốn thời gian, thông tin rải rác trên nhiều công cụ, đội ngũ thiếu quy trình và phân công rõ ràng.' }, note: { en: 'We had big goals, but the systems couldn’t keep up.', vi: 'Mục tiêu thì lớn, nhưng hệ thống chưa theo kịp.' } },
+      { label: { en: 'My insight', vi: 'Nhận định' }, text: { en: 'We needed one place for data and communication, clearer workflows, and a way to measure what really mattered.', vi: 'Cần một nơi chung cho dữ liệu và trao đổi, quy trình rõ ràng hơn, và cách đo những gì thật sự quan trọng.' }, note: { en: 'Better systems could create better impact.', vi: 'Hệ thống tốt hơn tạo ra tác động tốt hơn.' } },
+      { label: { en: 'My action', vi: 'Hành động' }, text: { en: 'Built and documented SOPs, centralised information and project management, and coordinated cross-team workflows.', vi: 'Xây dựng và chuẩn hoá SOP, tập trung thông tin và quản lý dự án, điều phối quy trình giữa các nhóm.' }, note: { en: 'I turned insights into systems the team could use.', vi: 'Biến nhận định thành hệ thống cả đội dùng được.' } },
+      { label: { en: 'The outcome', vi: 'Kết quả' }, text: { en: 'More efficient and consistent workflows, faster and clearer communication, and a better experience for students and clients.', vi: 'Quy trình hiệu quả và nhất quán hơn, trao đổi nhanh và rõ hơn, trải nghiệm tốt hơn cho học viên và khách hàng.' }, note: { en: 'We worked better together and delivered more value.', vi: 'Làm việc ăn ý hơn và tạo ra nhiều giá trị hơn.' } },
+    ],
+    pillarsTitle: { en: 'My role in three pillars', vi: 'Vai trò của mình qua ba trụ cột' },
+    pillars: [
+      { title: { en: 'Business development', vi: 'Phát triển kinh doanh' }, motto: { en: 'Turning opportunities into growth.', vi: 'Biến cơ hội thành tăng trưởng.' }, points: { en: ['Identified market opportunities and growth areas', 'Developed partnerships and collaborations', 'Contributed to service development and pricing', 'Supported revenue growth and brand positioning'], vi: ['Xác định cơ hội thị trường và mảng tăng trưởng', 'Phát triển quan hệ đối tác và hợp tác', 'Góp phần phát triển dịch vụ và định giá', 'Hỗ trợ tăng trưởng doanh thu và định vị thương hiệu'] } },
+      { title: { en: 'Operations & COO', vi: 'Vận hành & COO' }, motto: { en: 'Turning ideas into systems that work.', vi: 'Biến ý tưởng thành hệ thống chạy được.' }, points: { en: ['Coordinated internal teams and projects', 'Designed and improved workflows and SOPs', 'Planned and executed events and programmes', 'Ensured smooth execution and quality control'], vi: ['Điều phối đội ngũ và dự án nội bộ', 'Thiết kế và cải tiến quy trình, SOP', 'Lên kế hoạch và tổ chức sự kiện, chương trình', 'Đảm bảo triển khai trơn tru và kiểm soát chất lượng'] } },
+      { title: { en: 'Account management', vi: 'Quản lý khách hàng' }, motto: { en: 'Turning relationships into long-term value.', vi: 'Biến mối quan hệ thành giá trị lâu dài.' }, points: { en: ['Managed client communication and relationships', 'Translated client needs into solutions', 'Coordinated project delivery and client experience', 'Maintained long-term partnerships and trust'], vi: ['Quản lý trao đổi và quan hệ với khách hàng', 'Chuyển nhu cầu khách hàng thành giải pháp', 'Điều phối triển khai dự án và trải nghiệm khách hàng', 'Duy trì quan hệ đối tác lâu dài và niềm tin'] } },
+    ],
+    impact: [['1K+', { en: 'students reached and connected', vi: 'học viên đã kết nối' }], ['50+', { en: 'events organised', vi: 'sự kiện đã tổ chức' }], ['10+', { en: 'active learning groups', vi: 'nhóm học tập đang hoạt động' }], ['60%', { en: 'repeat rate from students and clients', vi: 'tỷ lệ học viên, khách hàng quay lại' }], ['4.9/5', { en: 'community rating', vi: 'đánh giá từ cộng đồng' }]],
+    gallery: [{ src: '/images/projects/detail/rbl-class.jpg', caption: { en: 'An in-person class with Run By Linh students', vi: 'Một buổi học trực tiếp cùng học viên Run By Linh' }, wide: true }, { src: '/images/projects/run-by-linh.jpg', caption: { en: 'The Run By Linh team', vi: 'Đội ngũ Run By Linh' } }, { src: '/images/projects/detail/rbl-work.jpg', caption: { en: 'Behind the operations', vi: 'Phía sau công việc vận hành' } }],
+    takeaway: { en: 'Building a business taught me to think beyond my own role. Growth comes from connecting people, communication, operations and business thinking, and from knowing when to step in, take responsibility and build what is missing.', vi: 'Xây một doanh nghiệp dạy mình nghĩ xa hơn vai trò của bản thân. Tăng trưởng đến từ việc kết nối con người, truyền thông, vận hành và tư duy kinh doanh, và từ việc biết khi nào cần bước vào, nhận trách nhiệm và xây cái còn thiếu.' },
+  },
+
+  mctimes: {
+    intro: {
+      en: 'MCTimes was a student-led media project I founded in my second year of university, focused on current events, social issues and youth perspectives. It taught me that making a video is not only about what happens in front of the camera. It starts with choosing the right story, finding the right angle and working out how to make people care.',
+      vi: 'MCTimes là dự án truyền thông do sinh viên thực hiện mà mình sáng lập năm hai đại học, tập trung vào thời sự, vấn đề xã hội và góc nhìn của người trẻ. Dự án dạy mình rằng làm video không chỉ là những gì diễn ra trước ống kính. Nó bắt đầu từ việc chọn đúng câu chuyện, tìm đúng góc nhìn và làm sao để người xem thật sự quan tâm.',
+    },
+    stepsTitle: { en: 'The content journey', vi: 'Hành trình một nội dung' },
+    steps: [
+      { label: { en: 'Find the story', vi: 'Tìm câu chuyện' }, text: { en: 'Track trends, social topics and relevant stories.', vi: 'Theo dõi xu hướng, chủ đề xã hội và câu chuyện liên quan.' } },
+      { label: { en: 'Find the angle', vi: 'Tìm góc nhìn' }, text: { en: 'Identify the hook, the audience insight and the discussion point.', vi: 'Xác định điểm thu hút, insight khán giả và vấn đề để thảo luận.' } },
+      { label: { en: 'Build the story', vi: 'Xây câu chuyện' }, text: { en: 'Research, fact-check, write and refine the script.', vi: 'Nghiên cứu, kiểm chứng, viết và hoàn thiện kịch bản.' } },
+      { label: { en: 'Bring it to life', vi: 'Hiện thực hoá' }, text: { en: 'Coordinate hosts, filming, editing and visual direction.', vi: 'Điều phối MC, quay, dựng và định hướng hình ảnh.' } },
+      { label: { en: 'Publish & learn', vi: 'Đăng & rút kinh nghiệm' }, text: { en: 'Publish on Facebook and track performance to improve.', vi: 'Đăng trên Facebook và theo dõi hiệu quả để cải thiện.' } },
+    ],
+    pillarsTitle: { en: 'The approach', vi: 'Cách tiếp cận' },
+    pillars: [
+      { title: { en: 'Fact-first content', vi: 'Sự thật trước tiên' }, motto: { en: 'Every story is researched, fact-checked and presented with a neutral, balanced tone.', vi: 'Mỗi câu chuyện đều được nghiên cứu, kiểm chứng và trình bày với giọng trung lập, cân bằng.' } },
+      { title: { en: 'Audience-centred', vi: 'Lấy khán giả làm trung tâm' }, motto: { en: 'We chose topics that matter to students and spark real conversations.', vi: 'Chọn chủ đề có ý nghĩa với sinh viên và tạo ra thảo luận thật.' } },
+      { title: { en: 'Data-driven improvement', vi: 'Cải thiện dựa trên dữ liệu' }, motto: { en: 'We tracked performance after every video to learn and make better content.', vi: 'Theo dõi hiệu quả sau mỗi video để học và làm nội dung tốt hơn.' } },
+    ],
+    impact: [['12', { en: 'videos produced', vi: 'video đã sản xuất' }], ['+52%', { en: 'page follower growth', vi: 'tăng người theo dõi trang' }], ['20K+', { en: 'peak reach on one video', vi: 'tiếp cận cao nhất một video' }], ['~1,000', { en: 'reactions and comments', vi: 'lượt tương tác và bình luận' }], ['~500', { en: 'club sign-ups, the most in its history', vi: 'đăng ký CLB, cao nhất lịch sử' }]],
+    gallery: [{ src: '/images/projects/detail/mctimes-tet.jpg', caption: { en: 'From the Tết video “Mừng Xuân Giáp Thìn”', vi: 'Trích video Tết “Mừng Xuân Giáp Thìn”' }, wide: true }],
+    takeaway: { en: 'Every video starts with a question, and every video aims to create impact. The top video, a piece on letting go of the old to welcome the new at Tết, reached more than 20,000 people, and every one of the 12 videos passed 1,000 views.', vi: 'Mỗi video bắt đầu từ một câu hỏi và hướng tới một tác động. Video nổi bật nhất, về việc buông bỏ cái cũ để đón cái mới dịp Tết, tiếp cận hơn 20.000 người, và cả 12 video đều vượt 1.000 lượt xem.' },
+  },
+
+  langfarm: {
+    intro: {
+      en: 'A business development class project in the joint programme with Université de Rouen Normandie. Our team built a hypothetical strategy for bringing L’Angfarm herbal artichoke tea to France. It was not a real export, but it was a full piece of market-entry work, from understanding the French market to a strategy we could defend together.',
+      vi: 'Dự án môn phát triển kinh doanh trong chương trình liên kết với Université de Rouen Normandie. Nhóm xây dựng chiến lược giả định đưa trà atiso L’Angfarm sang Pháp. Đây không phải một thương vụ xuất khẩu thật, nhưng là một bài thâm nhập thị trường đầy đủ, từ hiểu thị trường Pháp đến một chiến lược cả nhóm có thể bảo vệ.',
+    },
+    stepsTitle: { en: 'My role as team leader', vi: 'Vai trò trưởng nhóm' },
+    steps: [
+      { label: { en: 'Set the direction', vi: 'Định hướng' }, text: { en: 'Defined the project scope, chose France as the target market and connected the research to a clear strategic question.', vi: 'Xác định phạm vi, chọn Pháp làm thị trường mục tiêu và gắn nghiên cứu với một câu hỏi chiến lược rõ ràng.' } },
+      { label: { en: 'Keep the team moving', vi: 'Giữ nhịp cho nhóm' }, text: { en: 'Coordinated discussions, divided the work and kept the team aligned across research, analysis and strategy.', vi: 'Điều phối thảo luận, phân chia công việc và giữ cả nhóm thống nhất qua các bước nghiên cứu, phân tích, chiến lược.' } },
+      { label: { en: 'Turn research into strategy', vi: 'Từ nghiên cứu đến chiến lược' }, text: { en: 'Guided the team from PESTEL and consumer research to TAM/SAM/SOM sizing, competitor analysis, SWOT and the 4P plan.', vi: 'Dẫn nhóm đi từ PESTEL, nghiên cứu người tiêu dùng đến ước tính TAM/SAM/SOM, phân tích đối thủ, SWOT và kế hoạch 4P.' } },
+      { label: { en: 'Bring it all together', vi: 'Tổng hợp' }, text: { en: 'Synthesised individual contributions into one market-entry strategy and the final presentation.', vi: 'Gộp phần việc của từng người thành một chiến lược thâm nhập thống nhất và bài thuyết trình cuối kỳ.' } },
+    ],
+    pillarsTitle: { en: 'How the work came together', vi: 'Cách cả nhóm làm việc' },
+    pillars: [
+      { title: { en: 'Research', vi: 'Nghiên cứu' }, motto: { en: 'Market, consumer and competitor insights.', vi: 'Insight về thị trường, người tiêu dùng, đối thủ.' } },
+      { title: { en: 'Discuss', vi: 'Thảo luận' }, motto: { en: 'Open discussions and idea sharing.', vi: 'Thảo luận cởi mở và chia sẻ ý tưởng.' } },
+      { title: { en: 'Plan', vi: 'Lập kế hoạch' }, motto: { en: 'Data-driven analysis and decisions.', vi: 'Phân tích và ra quyết định dựa trên dữ liệu.' } },
+      { title: { en: 'Defend', vi: 'Bảo vệ' }, motto: { en: 'A clear presentation and a confident defence.', vi: 'Trình bày rõ ràng và bảo vệ tự tin.' } },
+    ],
+    impact: [['15.5/20', { en: 'highest score in the class', vi: 'điểm cao nhất lớp' }]],
+    gallery: [{ src: '/images/projects/detail/langfarm-report.jpg', caption: { en: 'Final report cover', vi: 'Bìa báo cáo cuối kỳ' } }, { src: '/images/projects/detail/langfarm-discuss.jpg', caption: { en: 'Team discussion', vi: 'Nhóm thảo luận' } }, { src: '/images/projects/detail/langfarm-defend.jpg', caption: { en: 'Final defence', vi: 'Buổi bảo vệ cuối kỳ' } }],
+    takeaway: { en: 'For me, leadership was not about having every answer. It was about helping the team find the right ones together.', vi: 'Với mình, làm trưởng nhóm không phải là có sẵn mọi câu trả lời, mà là giúp cả nhóm cùng tìm ra câu trả lời đúng.' },
+  },
+
+  vtvlive: {
+    intro: {
+      en: 'I joined VTVLive, a digital media platform under Vietnam Television, at its Digital Service Center from 10 March to 21 June 2025, as part of my internship and graduation thesis. I wanted to see what it was like to work in a professional media environment, with real audiences, real projects and real expectations.',
+      vi: 'Mình thực tập tại Trung tâm Dịch vụ Số của VTVLive, nền tảng truyền thông số thuộc Đài Truyền hình Việt Nam, từ 10/3 đến 21/6/2025, trong khuôn khổ thực tập và khoá luận tốt nghiệp. Mình muốn trải nghiệm làm việc trong một môi trường truyền thông chuyên nghiệp, với khán giả thật, dự án thật và kỳ vọng thật.',
+    },
+    stepsTitle: { en: 'What I worked on', vi: 'Những việc mình đã làm' },
+    steps: [
+      { label: { en: 'Content', vi: 'Nội dung' }, text: { en: 'Created and adapted content for Facebook, TikTok and YouTube across livestreaming, eSports and interactive programmes.', vi: 'Viết và chuyển thể nội dung cho Facebook, TikTok, YouTube ở mảng livestream, eSports và chương trình tương tác.' } },
+      { label: { en: 'Media & events', vi: 'Truyền thông & sự kiện' }, text: { en: 'Supported livestreams, eSports events, media campaigns and collaborations with KOLs and content creators.', vi: 'Hỗ trợ livestream, sự kiện eSports, chiến dịch truyền thông và hợp tác với KOL, nhà sáng tạo nội dung.' } },
+      { label: { en: 'Audience & market', vi: 'Khán giả & thị trường' }, text: { en: 'Researched livestreaming and eSports trends, analysed user behaviour and explored potential international markets.', vi: 'Nghiên cứu xu hướng livestream, eSports, phân tích hành vi người dùng và tìm hiểu thị trường quốc tế tiềm năng.' } },
+      { label: { en: 'Strategy', vi: 'Chiến lược' }, text: { en: 'Contributed to market-entry strategies for VTVLive’s interactive television technology.', vi: 'Đóng góp vào chiến lược thâm nhập thị trường cho công nghệ truyền hình tương tác của VTVLive.' } },
+    ],
+    impact: [['17/20', { en: 'internship evaluation, highest in the major', vi: 'điểm thực tập, cao nhất chuyên ngành' }]],
+    gallery: [{ src: '/images/projects/vtvlive.jpg', caption: { en: 'VTVLive office, Hanoi', vi: 'Văn phòng VTVLive, Hà Nội' } }],
+    takeaway: { en: 'I came in wanting to see how a large media organisation really works behind the scenes. I learned that good work is not only about completing your tasks. It is about seeing the bigger picture, working with different people and learning from every experience along the way.', vi: 'Mình đến với mong muốn xem một tổ chức truyền thông lớn vận hành thế nào phía sau. Mình học được rằng làm tốt không chỉ là hoàn thành nhiệm vụ, mà là nhìn được bức tranh lớn, làm việc với nhiều người khác nhau và học từ mọi trải nghiệm.' },
+  },
+
+  advisory: {
+    intro: {
+      en: 'Selected examples of strategic coaching and advisory work with entrepreneurs and small business owners. Client identities and sensitive business information are anonymised.',
+      vi: 'Một vài ví dụ về công việc coaching và tư vấn chiến lược cho người khởi nghiệp và chủ doanh nghiệp nhỏ. Danh tính khách hàng và thông tin nhạy cảm đã được ẩn.',
+    },
+    cases: [
+      {
+        title: { en: 'A multi-location entertainment business', vi: 'Doanh nghiệp giải trí nhiều địa điểm' },
+        focus: { en: 'Marketing strategy · Operations · KPI alignment', vi: 'Chiến lược marketing · Vận hành · Gắn KPI' },
+        challenge: { en: 'A lean three-person marketing team supported both long-term venues and short-term, event-based models across several locations. The team struggled with role allocation, marketing and sales alignment, campaign KPIs, and keeping the audience engaged after launch.', vi: 'Đội marketing ba người phải hỗ trợ cả các địa điểm hoạt động lâu dài lẫn mô hình sự kiện ngắn hạn ở nhiều nơi. Khó khăn nằm ở phân vai, sự phối hợp marketing với sales, KPI chiến dịch và giữ tương tác sau giai đoạn ra mắt.' },
+        analysis: { en: 'Reviewed the team’s structure, responsibilities, sales alignment, campaign lifecycle, KPI expectations and channel operations on Facebook and TikTok.', vi: 'Rà soát cơ cấu đội, phân công, sự phối hợp với sales, vòng đời chiến dịch, kỳ vọng KPI và vận hành kênh Facebook, TikTok.' },
+        recommendations: { en: ['Restructure responsibilities around the long-term and short-term models', 'Align marketing with shared sales KPIs and measurable contribution', 'Replace the broad idea of “viral” with measurable campaign indicators', 'Build a post-launch campaign lifecycle to sustain engagement', 'Develop a coordinated Facebook and TikTok content system'], vi: ['Phân lại trách nhiệm theo hai mô hình dài hạn và ngắn hạn', 'Gắn marketing với KPI chung cùng sales và đóng góp đo được', 'Thay khái niệm “viral” chung chung bằng chỉ số chiến dịch đo được', 'Xây vòng đời chiến dịch sau ra mắt để duy trì tương tác', 'Xây hệ thống nội dung phối hợp giữa Facebook và TikTok'] },
+      },
+      {
+        title: { en: 'A health and wellness ecosystem', vi: 'Hệ sinh thái sức khoẻ' },
+        focus: { en: 'Business strategy · Brand architecture · Customer journey', vi: 'Chiến lược kinh doanh · Kiến trúc thương hiệu · Hành trình khách hàng' },
+        challenge: { en: 'A growing group had expanded into pharmacy, wellness services, education and possible franchising. It needed a clear customer entry point and a focused marketing structure with limited resources.', vi: 'Một doanh nghiệp đang mở rộng sang nhà thuốc, dịch vụ chăm sóc sức khoẻ, đào tạo và có thể nhượng quyền. Bài toán là tạo một điểm chạm đầu vào rõ ràng và cấu trúc marketing tập trung khi nguồn lực có hạn.' },
+        analysis: { en: 'Mapped the ecosystem, brand roles, revenue streams, customer journeys and B2C/B2B opportunities to see where marketing would have the most impact.', vi: 'Vẽ lại hệ sinh thái, vai trò từng thương hiệu, nguồn doanh thu, hành trình khách hàng và cơ hội B2C/B2B để thấy marketing nên đặt ở đâu.' },
+        recommendations: { en: ['Position the membership club as the central entry point and growth hub', 'Clarify the role of each brand and business unit', 'Connect customer journeys across services, pharmacy, education and franchising', 'Separate B2C and B2B journeys while letting them reinforce each other', 'Use central campaigns and shared content systems to stretch limited resources'], vi: ['Đặt câu lạc bộ thành viên làm điểm chạm đầu vào và trung tâm tăng trưởng', 'Làm rõ vai trò của từng thương hiệu và đơn vị', 'Kết nối hành trình khách hàng giữa dịch vụ, nhà thuốc, đào tạo và nhượng quyền', 'Tách hành trình B2C và B2B nhưng để chúng bổ trợ nhau', 'Dùng chiến dịch trung tâm và hệ thống nội dung chung để tối ưu nguồn lực'] },
+      },
+    ],
+    takeawayLabel: { en: 'Beyond these cases', vi: 'Ngoài hai tình huống' },
+    takeaway: { en: 'Beyond these cases, I have given confidential coaching and advisory support to entrepreneurs and small business owners on marketing, business development, customer strategy, AI tools, workflow and execution.', vi: 'Ngoài hai tình huống này, mình còn hỗ trợ coaching và tư vấn bảo mật cho người khởi nghiệp, chủ doanh nghiệp nhỏ về marketing, phát triển kinh doanh, chiến lược khách hàng, công cụ AI, quy trình và triển khai.' },
+  },
+};
