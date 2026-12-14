@@ -149,6 +149,11 @@ export const projectDetails = {
       },
     ],
     impact: [['10,000+', { en: 'combined community members', vi: 'thành viên trong hai cộng đồng' }], ['2', { en: 'Facebook communities managed', vi: 'cộng đồng Facebook quản lý' }], ['3+', { en: 'years in marketing & sales', vi: 'năm làm marketing & bán hàng' }]],
+    gallery: [
+      { src: '/images/projects/detail/eci-cover.jpg', wide: true, caption: { en: 'Fanpage cover: the two-stage CEFR path, from foundations to exam prep. Source: EC Inspride fanpage', vi: 'Ảnh bìa fanpage: lộ trình CEFR hai giai đoạn, từ nền tảng đến luyện thi. Nguồn: fanpage EC Inspride' } },
+      { src: '/images/projects/detail/eci-summer.jpg', caption: { en: 'Summer enrolment campaign. Source: EC Inspride fanpage', vi: 'Chiến dịch tuyển sinh mùa hè. Nguồn: fanpage EC Inspride' } },
+      { src: '/images/projects/detail/eci-green-day.jpg', caption: { en: 'World Environment Day post. Source: EC Inspride fanpage', vi: 'Bài đăng Ngày Môi trường Thế giới. Nguồn: fanpage EC Inspride' } },
+    ],
     takeawayLabel: { en: 'From my performance assessment by the director', vi: 'Trích đánh giá của giám đốc trung tâm' },
     takeaway: { en: '“She could craft engaging content one day and pull together a performance report the next, adapting naturally to whatever the task required.”', vi: '“Hôm nay cô ấy có thể viết nội dung cuốn hút, hôm sau đã tổng hợp xong báo cáo hiệu quả, thích nghi rất tự nhiên với bất cứ việc gì được giao.”' },
   },
