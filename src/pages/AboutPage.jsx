@@ -60,7 +60,7 @@ export default function AboutPage() {
 
     <section className="shell profile-section">
       <div className="profile-section-head profile-section-row"><div><div className="eyebrow">{vi ? 'Dự án tiêu biểu' : 'Selected work'}</div><h2>{vi ? 'Một vài việc mình tự hào.' : 'A few things I’m proud of.'}</h2></div><Link className="cta" to="/projects">{vi ? 'Xem tất cả dự án' : 'All projects'} <span>↗</span></Link></div>
-      <div className="case-grid">{projects.slice(0, 3).map(p => <ProjectCard key={p.title.en} project={p} language={language} />)}</div>
+      <div className="case-grid">{projects.slice(0, 3).map(p => <ProjectCard key={p.title.en} project={p} language={language} compact />)}</div>
     </section>
 
     <section className="shell profile-section profile-split">

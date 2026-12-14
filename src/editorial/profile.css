@@ -65,17 +65,31 @@
 .editorial-site .profile-page .profile-section-row h2{margin-bottom:0}
 .editorial-site .profile-page .profile-section-row+.case-grid{margin-top:34px}
 /* Case-study cards (About + Projects) */
-.editorial-site .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.editorial-site .case-card{border:1px solid var(--line);background:#fff;padding:28px 26px;display:flex;flex-direction:column}
+.editorial-site .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.editorial-site .case-card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;transition:border-color .25s,box-shadow .25s,transform .25s}
+.editorial-site .case-card:hover{border-color:#C9D2E3;box-shadow:0 18px 40px -24px rgba(23,25,29,.35);transform:translateY(-2px)}
+.editorial-site .case-media{aspect-ratio:16/10;overflow:hidden;background:#ECEEF1}
+.editorial-site .case-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.editorial-site .case-card:hover .case-media img{transform:scale(1.04)}
+.editorial-site .case-placeholder{height:100%;display:flex;align-items:flex-end;padding:24px;background:linear-gradient(135deg,#17191D,#2B3A5C)}
+.editorial-site .case-placeholder span{font:400 28px/1.15 var(--serif);color:#fff;max-width:80%}
+.editorial-site .case-placeholder span:after{content:'';display:block;width:28px;height:3px;background:#7E9EE8;margin-top:16px}
+.editorial-site .case-body{padding:26px 26px 24px;display:flex;flex-direction:column;flex:1}
 .editorial-site .case-card .eyebrow{color:#245CE6}
-.editorial-site .case-card h3{font:400 24px/1.25 var(--serif);color:var(--ocean);margin:14px 0 8px;letter-spacing:-.3px}
-.editorial-site .case-meta{font-size:12px;color:#7B8490;margin-bottom:16px}
-.editorial-site .case-card p{font-size:13.5px;line-height:1.8;color:#4A5562;margin:0 0 12px}
-.editorial-site .case-card p strong{color:var(--ocean);font-weight:600}
-.editorial-site .case-results{display:flex;flex-wrap:wrap;gap:22px;margin:auto 0 0;padding-top:18px;border-top:1px solid var(--line)}
-.editorial-site .case-results dt{font:400 26px/1 var(--serif);color:var(--ocean)}
-.editorial-site .case-results dd{margin:6px 0 0;font-size:11px;color:#68717D}
-.editorial-site .projects-page .case-grid{grid-template-columns:repeat(2,1fr);padding-bottom:30px}
-.editorial-site .projects-page .work-row{margin-top:0}
-@media(max-width:1050px){.editorial-site .case-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.editorial-site .case-grid,.editorial-site .projects-page .case-grid{grid-template-columns:1fr}}
+.editorial-site .case-card h3{font:400 25px/1.22 var(--serif);color:var(--ocean);margin:12px 0 8px;letter-spacing:-.4px}
+.editorial-site .case-meta{font-size:12px;color:#7B8490;margin-bottom:18px}
+.editorial-site .case-card p{font-size:13.5px;line-height:1.8;color:#4A5562;margin:0 0 14px}
+.editorial-site .case-card .case-label strong{display:block;font-size:10px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--ocean);margin-bottom:4px}
+.editorial-site .case-results{display:flex;flex-wrap:wrap;gap:12px 26px;margin:auto 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.editorial-site .case-results dt{font:400 30px/1 var(--serif);color:#245CE6;letter-spacing:-.5px}
+.editorial-site .case-results dd{margin:6px 0 0;font-size:11px;letter-spacing:.3px;color:#68717D}
+.editorial-site .projects-page .case-grid{grid-template-columns:repeat(2,1fr);padding-bottom:70px}
+.editorial-site .case-featured{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr}
+.editorial-site .case-featured .case-media{aspect-ratio:auto;min-height:420px}
+.editorial-site .case-featured .case-body{padding:40px 40px 34px}
+.editorial-site .case-featured h3{font-size:34px;line-height:1.15}
+.editorial-site .case-featured .case-results dt{font-size:38px}
+.editorial-site .case-reverse{grid-template-columns:1fr 1.15fr}
+.editorial-site .case-reverse .case-media{order:2}
+@media(max-width:1050px){.editorial-site .case-grid{grid-template-columns:1fr 1fr}.editorial-site .case-featured{grid-template-columns:1fr}.editorial-site .case-reverse .case-media{order:0}.editorial-site .case-featured .case-media{aspect-ratio:16/9;min-height:0}}
+@media(max-width:700px){.editorial-site .case-grid,.editorial-site .projects-page .case-grid{grid-template-columns:1fr}.editorial-site .case-featured .case-body{padding:26px}.editorial-site .case-featured h3{font-size:27px}}

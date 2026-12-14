@@ -103,9 +103,11 @@ export const experience = [
 ];
 
 // Case studies for the Projects page; the first three also appear on About.
+// Photos come from the author's own portfolio.
 export const projects = [
   {
     tag: { en: 'Operations · Entrepreneurship', vi: 'Vận hành · Khởi nghiệp' },
+    image: '/images/projects/run-by-linh.jpg',
     title: { en: 'Building the operating system for Run By Linh', vi: 'Xây nền tảng vận hành cho Run By Linh' },
     meta: { en: 'Co-founder & COO · 2024 – present', vi: 'Đồng sáng lập & COO · 2024 – nay' },
     challenge: { en: 'Operations were manual, information was scattered across tools, and teams lacked clear workflows and ownership.', vi: 'Vận hành thủ công, thông tin rải rác trên nhiều công cụ, đội ngũ thiếu quy trình và phân công rõ ràng.' },
@@ -114,6 +116,7 @@ export const projects = [
   },
   {
     tag: { en: 'Media · Content', vi: 'Truyền thông · Nội dung' },
+    image: '/images/projects/mctimes.jpg',
     title: { en: 'MCTimes: from finding a story to telling it well', vi: 'MCTimes: từ tìm câu chuyện đến kể cho hay' },
     meta: { en: 'Founder & Chief Editor · 2023', vi: 'Sáng lập & Tổng biên tập · 2023' },
     challenge: { en: 'Make student media people actually watch, without giving up accuracy.', vi: 'Làm truyền thông sinh viên mà người xem thật sự quan tâm, nhưng vẫn giữ sự chính xác.' },
@@ -122,6 +125,7 @@ export const projects = [
   },
   {
     tag: { en: 'Market entry · Strategy', vi: 'Thâm nhập thị trường · Chiến lược' },
+    image: '/images/projects/langfarm.jpg',
     title: { en: 'L’Angfarm artichoke tea: a French market-entry strategy', vi: 'Trà atiso L’Angfarm: chiến lược thâm nhập thị trường Pháp' },
     meta: { en: 'Team leader · Academic project with Université de Rouen Normandie · 2024', vi: 'Trưởng nhóm · Dự án học thuật cùng Université de Rouen Normandie · 2024' },
     challenge: { en: 'Develop a hypothetical export strategy for a Vietnamese herbal tea in France.', vi: 'Xây dựng chiến lược xuất khẩu giả định cho một sản phẩm trà thảo mộc Việt sang Pháp.' },
@@ -130,6 +134,7 @@ export const projects = [
   },
   {
     tag: { en: 'Media · Market research', vi: 'Truyền thông · Nghiên cứu thị trường' },
+    image: '/images/projects/vtvlive.jpg',
     title: { en: 'VTVLive: content and international market research', vi: 'VTVLive: nội dung và nghiên cứu thị trường quốc tế' },
     meta: { en: 'Content Marketing Intern · Mar – Jun 2025', vi: 'Thực tập sinh Content Marketing · 03 – 06/2025' },
     challenge: { en: 'Bring classroom knowledge into a national media organisation with real audiences and expectations.', vi: 'Đưa kiến thức trên lớp vào một tổ chức truyền thông quốc gia với khán giả và kỳ vọng thực tế.' },
@@ -146,6 +151,7 @@ export const projects = [
   },
   {
     tag: { en: 'Academic', vi: 'Học thuật' },
+    image: '/images/projects/class-projects.jpg',
     title: { en: 'Class projects, usually as team leader', vi: 'Dự án trên lớp, thường ở vai trò trưởng nhóm' },
     meta: { en: 'Thuongmai University × Université de Rouen Normandie', vi: 'Đại học Thương mại × Université de Rouen Normandie' },
     challenge: { en: 'Economic and import–export analysis (Vietnam–China), a zero-waste candle brand, new product development, market entry and local marketing, a consumer behaviour survey, and HR management at Samsung.', vi: 'Phân tích kinh tế và xuất nhập khẩu (Việt Nam – Trung Quốc), thương hiệu nến zero-waste, phát triển sản phẩm mới, thâm nhập và marketing địa phương, khảo sát hành vi người tiêu dùng, quản trị nhân sự tại Samsung.' },
