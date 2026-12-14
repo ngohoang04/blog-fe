@@ -249,3 +249,8 @@
 /* Back link: bigger and bolder so it is easy to spot. */
 .editorial-site .project-detail .detail-back{font-size:15px;font-weight:800;letter-spacing:1.2px;color:#10233F;gap:10px;padding:10px 0}
 .editorial-site .project-detail .detail-back .arrow-icon{width:18px;height:18px;stroke-width:2.4}
+
+/* Photo under the Expertise tags on About. */
+.editorial-site .profile-side-photo{margin:40px 0 0}
+.editorial-site .profile-side-photo img{display:block;width:100%;height:auto}
+.editorial-site .profile-side-photo figcaption{margin-top:10px;font-size:12px;color:#596473}
