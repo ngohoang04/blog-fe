@@ -3,10 +3,9 @@ import { Link } from 'react-router-dom';
 import { FiMail, FiLinkedin, FiInstagram, FiFacebook, FiMapPin, FiArrowUpRight } from 'react-icons/fi';
 import { useLanguage } from '../context/LanguageContext';
 import { useCustomPortrait } from '../editorial/SiteImages';
-import { profile, summary, facts, experience, education, expertise } from '../editorial/profile';
+import { pick, profile, summary, highlights, experience, projects, education, certificates, expertise } from '../editorial/profile';
+import ProjectCard from '../editorial/ProjectCard';
 import '../editorial/profile.css';
-
-const pick = (value, language) => (value && typeof value === 'object' ? value[language] ?? value.en : value);
 
 function Portrait() {
   const saved = useCustomPortrait();
@@ -36,7 +35,7 @@ export default function AboutPage() {
     <section className="shell profile-hero">
       <Portrait />
       <div className="profile-intro">
-        <div className="eyebrow">{vi ? 'Giới thiệu' : 'About the author'}</div>
+        <div className="eyebrow">{pick(profile.disciplines, language)}</div>
         <h1>{profile.name}<span>{profile.altName}</span></h1>
         <p className="profile-role">{pick(profile.role, language)}</p>
         <p className="profile-location"><FiMapPin aria-hidden /> {pick(profile.location, language)}</p>
@@ -46,7 +45,7 @@ export default function AboutPage() {
     </section>
 
     <section className="shell"><dl className="profile-facts">
-      {facts.map(f => <div key={f.label.en}><dt>{pick(f.label, language)}</dt><dd>{pick(f.value, language)}</dd></div>)}
+      {highlights.map(h => <div key={h.value}><dt>{h.value}</dt><dd>{pick(h.label, language)}</dd></div>)}
     </dl></section>
 
     <section className="shell profile-section">
@@ -54,9 +53,14 @@ export default function AboutPage() {
       <ol className="profile-timeline">
         {experience.map(item => <li key={pick(item.org, 'en') + pick(item.role, 'en')}>
           <div className="profile-period">{pick(item.period, language) || ''}</div>
-          <div><h3>{pick(item.role, language)}</h3><div className="profile-org">{pick(item.org, language)}</div><p>{pick(item.detail, language)}</p></div>
+          <div><h3>{pick(item.role, language)}</h3><div className="profile-org">{pick(item.org, language)}</div><p>{pick(item.detail, language)}</p>{item.points && <ul className="profile-points">{pick(item.points, language).map(x => <li key={x}>{x}</li>)}</ul>}</div>
         </li>)}
       </ol>
+    </section>
+
+    <section className="shell profile-section">
+      <div className="profile-section-head profile-section-row"><div><div className="eyebrow">{vi ? 'Dự án tiêu biểu' : 'Selected work'}</div><h2>{vi ? 'Một vài việc mình tự hào.' : 'A few things I’m proud of.'}</h2></div><Link className="cta" to="/projects">{vi ? 'Xem tất cả dự án' : 'All projects'} <span>↗</span></Link></div>
+      <div className="case-grid">{projects.slice(0, 3).map(p => <ProjectCard key={p.title.en} project={p} language={language} />)}</div>
     </section>
 
     <section className="shell profile-section profile-split">
@@ -68,6 +72,9 @@ export default function AboutPage() {
         <div className="eyebrow">{vi ? 'Học vấn' : 'Education'}</div>
         <h3 className="profile-degree">{pick(education.degree, language)}</h3>
         <p className="profile-school">{pick(education.school, language)}</p>
+        <ul className="profile-points">{pick(education.honours, language).map(x => <li key={x}>{x}</li>)}</ul>
+        <div className="eyebrow profile-subhead">{vi ? 'Chứng chỉ & giải thưởng' : 'Certificates & recognition'}</div>
+        <ul className="profile-points">{pick(certificates, language).map(x => <li key={x}>{x}</li>)}</ul>
       </div>
     </section>
 

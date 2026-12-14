@@ -1,11 +1,16 @@
 import React, { useEffect, useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import api from '../api/axios';
-import { WorkHeader, EarlierWork } from '../editorial/StaticSections';
+import { WorkHeader } from '../editorial/StaticSections';
+import ProjectCard from '../editorial/ProjectCard';
+import { projects as caseStudies } from '../editorial/profile';
+import '../editorial/profile.css';
+
+// Admin-managed projects already covered by a case study below.
+const covered = /run\s*by\s*linh|vtvlive|vietnam decoded/i;
 export default function ProjectsPage() {
-  const { language, t } = useLanguage();
+  const { language } = useLanguage();
   const [state, setState] = useState({ loading: true, projects: [], error: false });
-  const [retry, setRetry] = useState(0);
   useEffect(() => {
     const controller = new AbortController();
     setState(v => ({...v, loading:true}));
@@ -13,9 +18,11 @@ export default function ProjectsPage() {
       if (!controller.signal.aborted) setState({ loading: false, projects: Array.isArray(data) ? data : data.projects || [], error: false });
     }).catch(() => { if (!controller.signal.aborted) setState({ loading: false, projects: [], error: true }); });
     return () => controller.abort();
-  }, [retry]);
-  return <div className="shell"><WorkHeader />
-    {state.loading ? <p className="results">{t('featuredProjects.loading')}</p> : state.error ? <p className="results"><button className="cta" onClick={()=>setRetry(v=>v+1)}>{language==='vi'?'Tải lại công việc':'Retry loading work'} ↗</button></p> : <div className="project-list">{state.projects.map(project => {
+  }, []);
+  const extra = state.projects.filter(p => !covered.test(p.name || p.title || ''));
+  return <div className="shell projects-page"><WorkHeader />
+    <div className="case-grid">{caseStudies.map(p => <ProjectCard key={p.title.en} project={p} language={language} />)}</div>
+    {!state.loading && !state.error && extra.length > 0 && <div className="project-list">{extra.map(project => {
       const name = project.name || project.title;
       const runByLinh = /run\s*by\s*linh/i.test(name);
       const decoded = /vietnam decoded/i.test(name);
@@ -29,6 +36,5 @@ export default function ProjectsPage() {
       {decoded && <p className="work-detail">{language === 'vi' ? 'Các bài viết về kinh doanh Việt Nam, thương mại số và truyền thông, chú ý đến bối cảnh phía sau những chuyển động thị trường.' : 'Long-form writing on Vietnamese business, digital commerce and media, with attention to the context behind market shifts.'}</p>}
       {link && <a href={link} target="_blank" rel="noopener noreferrer" className="cta">{language === 'vi' ? 'Xem dự án' : 'Project link'} ↗</a>}</div></article>;
     })}</div>}
-    <EarlierWork />
   </div>;
 }

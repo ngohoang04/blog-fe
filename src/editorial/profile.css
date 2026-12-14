@@ -19,12 +19,12 @@
 .editorial-site .profile-page .profile-facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
 .editorial-site .profile-page .profile-facts>div{padding:24px 20px 24px 0}
 .editorial-site .profile-page .profile-facts>div+div{padding-left:24px;border-left:1px solid var(--line)}
-.editorial-site .profile-page .profile-facts dt{font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:#7B8490;margin-bottom:9px}
-.editorial-site .profile-page .profile-facts dd{margin:0;font:400 19px/1.35 var(--serif);color:var(--ocean)}
+.editorial-site .profile-page .profile-facts dt{font:400 40px/1 var(--serif);color:var(--ocean);letter-spacing:-1px;margin-bottom:10px}
+.editorial-site .profile-page .profile-facts dd{margin:0;font-size:13px;line-height:1.5;color:#545D69}
 .editorial-site .profile-page .profile-section{padding-top:72px}
 .editorial-site .profile-page .profile-section-head h2{font:400 clamp(32px,3.6vw,44px)/1.15 var(--serif);color:var(--ocean);letter-spacing:-.8px;margin:14px 0 34px}
 .editorial-site .profile-page .profile-timeline{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.editorial-site .profile-page .profile-timeline li{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:28px 0;border-bottom:1px solid var(--line)}
+.editorial-site .profile-page .profile-timeline>li{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:28px 0;border-bottom:1px solid var(--line)}
 .editorial-site .profile-page .profile-period{font-size:12px;font-weight:600;letter-spacing:1px;color:#245CE6;padding-top:6px}
 .editorial-site .profile-page .profile-timeline h3{font:400 24px/1.3 var(--serif);color:var(--ocean);margin:0}
 .editorial-site .profile-page .profile-org{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#68717D;margin:8px 0 12px}
@@ -42,16 +42,40 @@
 .editorial-site .profile-page .profile-facts{grid-template-columns:1fr 1fr}
 .editorial-site .profile-page .profile-facts>div:nth-child(3){padding-left:0;border-left:0}
 .editorial-site .profile-page .profile-facts>div:nth-child(n+3){border-top:1px solid var(--line)}
-.editorial-site .profile-page .profile-timeline li{grid-template-columns:1fr;gap:8px}
+.editorial-site .profile-page .profile-timeline>li{grid-template-columns:1fr;gap:8px}
 .editorial-site .profile-page .profile-split{grid-template-columns:1fr;gap:44px}
 }
 @media(max-width:520px){
 .editorial-site .profile-page .profile-intro h1{font-size:44px}
 .editorial-site .profile-page .profile-section{padding-top:52px}
-.editorial-site .profile-page .profile-facts dd{font-size:17px}
+.editorial-site .profile-page .profile-facts dt{font-size:32px}
 .editorial-site .profile-page .profile-btn{width:100%;justify-content:center}
 }
 /* Home page: photo credit on the opening image, portrait in "Behind the journal" */
 .editorial-site .photo-caption .photo-credit{display:block;margin-top:6px;font-size:9px;font-weight:400;letter-spacing:.3px;opacity:.85}
 .editorial-site .personal-grid .personal-portrait{display:block;width:120px;height:160px;object-fit:cover;object-position:center 15%;background:#fff;margin-bottom:26px}
 @media(max-width:520px){.editorial-site .personal-grid .personal-portrait{width:96px;height:128px}}
+
+/* Experience bullets, honours, certificates */
+.editorial-site .profile-page .profile-points{margin:14px 0 0;padding:0;list-style:none;max-width:680px}
+.editorial-site .profile-page .profile-points li{position:relative;padding-left:18px;font-size:13.5px;line-height:1.75;color:#3F4752;margin-bottom:6px}
+.editorial-site .profile-page .profile-points li:before{content:'';position:absolute;left:0;top:.72em;width:7px;height:2px;background:#245CE6}
+.editorial-site .profile-page .profile-subhead{margin-top:34px}
+.editorial-site .profile-page .profile-section-row{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.editorial-site .profile-page .profile-section-row h2{margin-bottom:0}
+.editorial-site .profile-page .profile-section-row+.case-grid{margin-top:34px}
+/* Case-study cards (About + Projects) */
+.editorial-site .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.editorial-site .case-card{border:1px solid var(--line);background:#fff;padding:28px 26px;display:flex;flex-direction:column}
+.editorial-site .case-card .eyebrow{color:#245CE6}
+.editorial-site .case-card h3{font:400 24px/1.25 var(--serif);color:var(--ocean);margin:14px 0 8px;letter-spacing:-.3px}
+.editorial-site .case-meta{font-size:12px;color:#7B8490;margin-bottom:16px}
+.editorial-site .case-card p{font-size:13.5px;line-height:1.8;color:#4A5562;margin:0 0 12px}
+.editorial-site .case-card p strong{color:var(--ocean);font-weight:600}
+.editorial-site .case-results{display:flex;flex-wrap:wrap;gap:22px;margin:auto 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.editorial-site .case-results dt{font:400 26px/1 var(--serif);color:var(--ocean)}
+.editorial-site .case-results dd{margin:6px 0 0;font-size:11px;color:#68717D}
+.editorial-site .projects-page .case-grid{grid-template-columns:repeat(2,1fr);padding-bottom:30px}
+.editorial-site .projects-page .work-row{margin-top:0}
+@media(max-width:1050px){.editorial-site .case-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.editorial-site .case-grid,.editorial-site .projects-page .case-grid{grid-template-columns:1fr}}
