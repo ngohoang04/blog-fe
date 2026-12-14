@@ -82,8 +82,10 @@ export default function ProjectDetailPage() {
           <p><strong>{vi ? 'Bài toán' : 'The challenge'}</strong>{t(c.challenge)}</p>
           <p><strong>{vi ? 'Phân tích' : 'My analysis'}</strong>{t(c.analysis)}</p>
           {c.question && <p className="detail-question"><strong>{vi ? 'Câu hỏi gốc' : 'The core question'}</strong>{t(c.question)}</p>}
-          <strong>{vi ? 'Đề xuất' : 'Recommendations'}</strong>
-          <ol>{t(c.recommendations).map(r => <li key={r}>{r}</li>)}</ol>
+          {c.findings && <><strong>{t(c.findingsTitle)}</strong>
+          <ul className="detail-findings">{t(c.findings).map(r => <li key={r}>{r}</li>)}</ul></>}
+          {c.recommendations && <><strong>{vi ? 'Đề xuất' : 'Recommendations'}</strong>
+          <ol>{t(c.recommendations).map(r => <li key={r}>{r}</li>)}</ol></>}
         </div>
       </div>)}
     </section>}
