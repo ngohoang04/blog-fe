@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FiMail, FiLinkedin, FiInstagram, FiFacebook, FiMapPin, FiArrowUpRight } from 'react-icons/fi';
+import { FiMail, FiPhone, FiLinkedin, FiInstagram, FiFacebook, FiMapPin, FiArrowUpRight } from 'react-icons/fi';
 import { useLanguage } from '../context/LanguageContext';
 import { useCustomPortrait } from '../editorial/SiteImages';
 import { pick, profile, summary, highlights, experience, projects, education, certificates, expertise } from '../editorial/profile';
@@ -19,11 +19,12 @@ function Portrait() {
 }
 
 function ContactLinks({ language }) {
-  const { email, linkedin, instagram, facebook } = profile.links;
+  const { email, phone, linkedin, instagram, facebook } = profile.links;
   return <div className="profile-actions">
     <Link className="profile-btn primary" to="/contact">{language === 'vi' ? 'Liên hệ hợp tác' : 'Get in touch'} <FiArrowUpRight aria-hidden /></Link>
     {linkedin && <a className="profile-btn" href={linkedin} target="_blank" rel="noopener noreferrer"><FiLinkedin aria-hidden /> LinkedIn</a>}
-    {email && <a className="profile-btn" href={`mailto:${email}`}><FiMail aria-hidden /> {email}</a>}
+    {email && <a className="profile-btn profile-btn-email" href={`mailto:${email}`}><FiMail aria-hidden /> {email}</a>}
+    {phone && <a className="profile-btn" href={`tel:${phone.replace(/\s/g, '')}`}><FiPhone aria-hidden /> {phone}</a>}
     {instagram && <a className="profile-icon" href={instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FiInstagram /></a>}
     {facebook && <a className="profile-icon" href={facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FiFacebook /></a>}
   </div>;

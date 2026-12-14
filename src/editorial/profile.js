@@ -25,10 +25,11 @@ export const profile = {
   role: { en: 'Co-founder & COO, Run By Linh', vi: 'Đồng sáng lập & COO, Run By Linh' },
   disciplines: { en: 'International Business · Marketing & Operations · AI & Digital', vi: 'Kinh doanh quốc tế · Marketing & Vận hành · AI & Số hoá' },
   links: {
-    email: '',
+    email: 'ngocuc.mail@gmail.com',
+    phone: '0988964235',
     linkedin: '',
     instagram: '',
-    facebook: '',
+    facebook: 'https://www.facebook.com/share/183WqknAvd/',
   },
 };
 

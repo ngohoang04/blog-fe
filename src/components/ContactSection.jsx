@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { FiMail, FiMapPin, FiLinkedin, FiInstagram } from 'react-icons/fi';
+import { FiMail, FiMapPin, FiPhone, FiLinkedin, FiInstagram, FiFacebook } from 'react-icons/fi';
+import { profile } from '../editorial/profile';
 import { useLanguage } from '../context/LanguageContext';
 import api from '../api/axios';
 import './ContactSection.css';
@@ -37,10 +38,14 @@ const ContactSection = () => {
           </p>
           
           <div className="contact-details">
-            <div className="contact-item">
+            {profile.links.email && <div className="contact-item">
               <FiMail className="contact-icon" />
-              <span>hello@vietnamdecoded.com</span>
-            </div>
+              <a href={`mailto:${profile.links.email}`}>{profile.links.email}</a>
+            </div>}
+            {profile.links.phone && <div className="contact-item">
+              <FiPhone className="contact-icon" />
+              <a href={`tel:${profile.links.phone.replace(/\s/g, '')}`}>{profile.links.phone}</a>
+            </div>}
             <div className="contact-item">
               <FiMapPin className="contact-icon" />
               <span>Hanoi, Vietnam</span>
@@ -48,8 +53,9 @@ const ContactSection = () => {
           </div>
           
           <div className="contact-socials">
-            <a href="#" className="social-link"><FiLinkedin /> LinkedIn</a>
-            <a href="#" className="social-link"><FiInstagram /> Instagram</a>
+            {profile.links.facebook && <a href={profile.links.facebook} className="social-link" target="_blank" rel="noopener noreferrer"><FiFacebook /> Facebook</a>}
+            {profile.links.linkedin && <a href={profile.links.linkedin} className="social-link" target="_blank" rel="noopener noreferrer"><FiLinkedin /> LinkedIn</a>}
+            {profile.links.instagram && <a href={profile.links.instagram} className="social-link" target="_blank" rel="noopener noreferrer"><FiInstagram /> Instagram</a>}
           </div>
         </div>
         

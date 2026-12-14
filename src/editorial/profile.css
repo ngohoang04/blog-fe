@@ -263,3 +263,4 @@
   .editorial-site .profile-page .profile-split>div:first-child .profile-side-photo{flex:1;display:flex;flex-direction:column;min-height:360px}
   .editorial-site .profile-page .profile-split>div:first-child .profile-side-photo img{flex:1;min-height:0;height:100%;object-fit:cover;object-position:42% 50%}
 }
+.editorial-site .profile-page .profile-btn-email{text-transform:none;letter-spacing:.3px}
