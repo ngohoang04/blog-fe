@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import api from '../api/axios';
 import { WorkHeader } from '../editorial/StaticSections';
 import ProjectCard from '../editorial/ProjectCard';
+import SmallProjects from '../editorial/SmallProjects';
 import { projects as caseStudies } from '../editorial/profile';
 import '../editorial/profile.css';
 
@@ -21,7 +22,8 @@ export default function ProjectsPage() {
   }, []);
   const extra = state.projects.filter(p => !covered.test(p.name || p.title || ''));
   return <div className="shell projects-page"><WorkHeader />
-    <div className="case-grid">{caseStudies.map((p, i) => <ProjectCard key={p.title.en} project={p} language={language} featured={i === 0 || i === caseStudies.length - 1} reverse={i > 0 && i === caseStudies.length - 1} />)}</div>
+    <div className="case-grid">{caseStudies.map((p, i) => <ProjectCard key={p.title.en} project={p} language={language} featured={i === 0} />)}</div>
+    <SmallProjects language={language} />
     {!state.loading && !state.error && extra.length > 0 && <div className="project-list">{extra.map(project => {
       const name = project.name || project.title;
       const runByLinh = /run\s*by\s*linh/i.test(name);
