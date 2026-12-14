@@ -51,3 +51,7 @@
 .editorial-site .profile-page .profile-facts dd{font-size:17px}
 .editorial-site .profile-page .profile-btn{width:100%;justify-content:center}
 }
+/* Home page: photo credit on the opening image, portrait in "Behind the journal" */
+.editorial-site .photo-caption .photo-credit{display:block;margin-top:6px;font-size:9px;font-weight:400;letter-spacing:.3px;opacity:.85}
+.editorial-site .personal-grid .personal-portrait{display:block;width:120px;height:160px;object-fit:cover;object-position:center 15%;background:#fff;margin-bottom:26px}
+@media(max-width:520px){.editorial-site .personal-grid .personal-portrait{width:96px;height:128px}}

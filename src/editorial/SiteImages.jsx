@@ -45,7 +45,11 @@ export function useCustomPortrait() {
   return images.profile !== defaults.profile ? images.profile : null;
 }
 
-export function EditorialImageCredit() {
+const credits = {
+  hero: 'Photograph by Dinh Sam Vu / Unsplash',
+  profile: 'Hanoi, Vietnam · Photograph by Hieu Tran / Unsplash',
+};
+export function EditorialImageCredit({ kind = 'profile', as: Tag = 'figcaption', className }) {
   const images = useContext(ImageContext);
-  return images.profile === defaults.profile ? <figcaption>Hanoi, Vietnam · Photograph by Hieu Tran / Unsplash</figcaption> : null;
+  return images[kind] === defaults[kind] ? <Tag className={className}>{credits[kind]}</Tag> : null;
 }
