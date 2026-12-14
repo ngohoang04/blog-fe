@@ -6,6 +6,7 @@ import ProjectCard from '../editorial/ProjectCard';
 import SmallProjects from '../editorial/SmallProjects';
 import { projects as caseStudies } from '../editorial/profile';
 import '../editorial/profile.css';
+import Arrow from '../editorial/Arrow';
 
 // Admin-managed projects already covered by a case study below.
 const covered = /run\s*by\s*linh|vtvlive|vietnam decoded/i;
@@ -36,7 +37,7 @@ export default function ProjectsPage() {
       return <article key={project.id} className={`work-row ${earlier ? 'work-secondary' : ''}`}><div><div className="eyebrow">{runByLinh ? (language === 'vi' ? 'Giáo dục & vận hành' : 'Education & operations') : decoded ? (language === 'vi' ? 'Dự án nội dung cá nhân' : 'Independent editorial work') : (language === 'vi' ? 'Kinh nghiệm' : 'Experience')}</div><h2>{name}</h2><div className="work-role">{runByLinh ? 'Co-founder & COO · 2024–present' : earlier ? (language === 'vi' ? 'Nghiên cứu thị trường · 2025' : 'Market research · 2025') : ''}</div>{thumbnail && <img className="work-thumbnail" src={thumbnail} alt={name} loading="lazy" />}</div><div><p>{project.description}</p>
       {runByLinh && <p className="work-detail">{language === 'vi' ? 'Lập kế hoạch triển khai chương trình, tổ chức quy trình nội bộ và phối hợp giữa học viên, giảng viên và đội ngũ.' : 'Day-to-day work includes planning programme delivery, organising internal workflows and coordinating learners, trainers and the team.'}</p>}
       {decoded && <p className="work-detail">{language === 'vi' ? 'Các bài viết về kinh doanh Việt Nam, thương mại số và truyền thông, chú ý đến bối cảnh phía sau những chuyển động thị trường.' : 'Long-form writing on Vietnamese business, digital commerce and media, with attention to the context behind market shifts.'}</p>}
-      {link && <a href={link} target="_blank" rel="noopener noreferrer" className="cta">{language === 'vi' ? 'Xem dự án' : 'Project link'} ↗</a>}</div></article>;
+      {link && <a href={link} target="_blank" rel="noopener noreferrer" className="cta">{language === 'vi' ? 'Xem dự án' : 'Project link'} <Arrow /></a>}</div></article>;
     })}</div>}
   </div>;
 }

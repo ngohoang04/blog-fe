@@ -116,3 +116,11 @@
 .editorial-site .small-card dd{margin:0;font-size:13px;line-height:1.7;color:#4A5562}
 @media(max-width:1050px){.editorial-site .small-grid{grid-template-columns:1fr 1fr}.editorial-site .small-head{grid-template-columns:1fr;gap:18px}}
 @media(max-width:700px){.editorial-site .small-grid{grid-template-columns:1fr}.editorial-site .small-projects{padding:50px 0 60px}}
+
+/* Line arrow icon (replaces the ↗ / → characters that iOS draws as emoji) */
+.editorial-site .arrow-icon,.arrow-icon{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;flex:none;transition:transform .25s ease}
+.editorial-site .cta .arrow-icon{width:15px;height:15px}
+.editorial-site a:hover>.arrow-icon,.editorial-site button:hover>.arrow-icon{transform:translate(2px,-2px)}
+.editorial-site .explore a .arrow-icon{width:.8em;height:.8em;margin-left:4px;color:var(--champagne)}
+.editorial-site .editorial-pagination .arrow-icon{width:18px;height:18px;vertical-align:middle}
+.btn-primary .arrow-icon{width:16px;height:16px;vertical-align:-3px;margin-left:4px}

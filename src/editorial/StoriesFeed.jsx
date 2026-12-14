@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import api from '../api/axios';
+import Arrow from './Arrow';
 const categories = ['All', 'Brands', 'People', 'Business', 'Culture'];
 function readTime(value, language) {
   const amount = String(value || '5').replace(/\s*min read$/i, '').trim();
@@ -53,16 +54,16 @@ export default function StoriesFeed({ home = false }) {
       <form onSubmit={e => { e.preventDefault(); update({ search: draft.trim(), page: '' }); }} className="editorial-search">
         <label className="sr-only" htmlFor="editorial-search">{t('latestStories.searchPlaceholder')}</label>
         <input id="editorial-search" className="search" type="search" value={draft} onChange={e => { setDraft(e.target.value); if (!e.target.value) update({ search: '', page: '' }); }} placeholder={t('latestStories.searchPlaceholder')} />
-        <button className="cta" type="submit">{language === 'vi' ? 'Tìm kiếm' : 'Search'} ↗</button>
+        <button className="cta" type="submit">{language === 'vi' ? 'Tìm kiếm' : 'Search'} <Arrow /></button>
       </form>
       <div className="filters">{categories.map(c => <button key={c} aria-pressed={category === c} className={category === c ? 'active' : ''} onClick={() => update({ category: c === 'All' ? '' : c, page: '' })}>{t(`latestStories.${c.toLowerCase()}`)}</button>)}</div>
     </div>}
     <div aria-live="polite" className="results">{state.loading ? t('latestStories.loading') : state.error ? <><span>{language === 'vi' ? 'Chưa tải được bài viết. ' : 'Unable to load stories. '}</span><button className="cta" onClick={() => setRetry(v => v + 1)}>{language === 'vi' ? 'Thử lại' : 'Try again'}</button></> : !home && `${state.total} ${language === 'vi' ? 'bài viết' : state.total === 1 ? 'story' : 'stories'}`}</div>
     {!state.loading && !state.error && (state.stories.length ? <div className={`stories ${home ? '' : 'allstories'}`}>{state.stories.map(s => <EditorialStoryCard key={s.id || s.slug} story={s} />)}</div> : <p className="no-results">{t('storiesPage.noStories')}</p>)}
     {!home && state.pages > 1 && <nav className="editorial-pagination" aria-label={language === 'vi' ? 'Phân trang' : 'Pagination'}>
-      <button disabled={page <= 1} onClick={() => update({ page: String(page - 1) })} aria-label={language === 'vi' ? 'Trang trước' : 'Previous page'}>←</button>
+      <button disabled={page <= 1} onClick={() => update({ page: String(page - 1) })} aria-label={language === 'vi' ? 'Trang trước' : 'Previous page'}><Arrow direction="left" /></button>
       <span>{page} / {state.pages}</span>
-      <button disabled={page >= state.pages} onClick={() => update({ page: String(page + 1) })} aria-label={language === 'vi' ? 'Trang sau' : 'Next page'}>→</button>
+      <button disabled={page >= state.pages} onClick={() => update({ page: String(page + 1) })} aria-label={language === 'vi' ? 'Trang sau' : 'Next page'}><Arrow direction="right" /></button>
     </nav>}
   </>;
 }
