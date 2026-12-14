@@ -93,9 +93,10 @@ export const projectDetails = {
 
   advisory: {
     intro: {
-      en: 'Selected examples of strategic coaching and advisory work with entrepreneurs and small business owners. Client identities and sensitive business information are anonymised.',
-      vi: 'Một vài ví dụ về công việc coaching và tư vấn chiến lược cho người khởi nghiệp và chủ doanh nghiệp nhỏ. Danh tính khách hàng và thông tin nhạy cảm đã được ẩn.',
+      en: 'I have worked on more than ten coaching and strategic advisory engagements with entrepreneurs and small business owners. Two of them are shown here as representative cases. Client identities and sensitive business information are anonymised.',
+      vi: 'Mình đã tham gia hơn 10 dự án coaching và tư vấn chiến lược cho người khởi nghiệp và chủ doanh nghiệp nhỏ. Dưới đây là hai tình huống tiêu biểu. Danh tính khách hàng và thông tin nhạy cảm đã được ẩn.',
     },
+    impact: [['10+', { en: 'advisory engagements', vi: 'doanh nghiệp đã tư vấn' }], ['2', { en: 'featured, anonymised cases', vi: 'tình huống tiêu biểu, đã ẩn danh' }]],
     cases: [
       {
         title: { en: 'A multi-location entertainment business', vi: 'Doanh nghiệp giải trí nhiều địa điểm' },
@@ -112,7 +113,7 @@ export const projectDetails = {
         recommendations: { en: ['Position the membership club as the central entry point and growth hub', 'Clarify the role of each brand and business unit', 'Connect customer journeys across services, pharmacy, education and franchising', 'Separate B2C and B2B journeys while letting them reinforce each other', 'Use central campaigns and shared content systems to stretch limited resources'], vi: ['Đặt câu lạc bộ thành viên làm điểm chạm đầu vào và trung tâm tăng trưởng', 'Làm rõ vai trò của từng thương hiệu và đơn vị', 'Kết nối hành trình khách hàng giữa dịch vụ, nhà thuốc, đào tạo và nhượng quyền', 'Tách hành trình B2C và B2B nhưng để chúng bổ trợ nhau', 'Dùng chiến dịch trung tâm và hệ thống nội dung chung để tối ưu nguồn lực'] },
       },
     ],
-    takeawayLabel: { en: 'Beyond these cases', vi: 'Ngoài hai tình huống' },
-    takeaway: { en: 'Beyond these cases, I have given confidential coaching and advisory support to entrepreneurs and small business owners on marketing, business development, customer strategy, AI tools, workflow and execution.', vi: 'Ngoài hai tình huống này, mình còn hỗ trợ coaching và tư vấn bảo mật cho người khởi nghiệp, chủ doanh nghiệp nhỏ về marketing, phát triển kinh doanh, chiến lược khách hàng, công cụ AI, quy trình và triển khai.' },
+    takeawayLabel: { en: 'Beyond these two cases', vi: 'Ngoài hai tình huống này' },
+    takeaway: { en: 'Across the other engagements, I have given confidential coaching and advisory support to entrepreneurs and small business owners on marketing, business development, customer strategy, AI tools, workflow and execution.', vi: 'Ở các dự án còn lại, mình hỗ trợ coaching và tư vấn bảo mật cho người khởi nghiệp, chủ doanh nghiệp nhỏ về marketing, phát triển kinh doanh, chiến lược khách hàng, công cụ AI, quy trình và triển khai.' },
   },
 };

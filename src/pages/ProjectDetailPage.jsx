@@ -71,7 +71,7 @@ export default function ProjectDetailPage() {
     </section>}
 
     {detail.cases && <section className="detail-section">
-      <h2>{vi ? 'Hai tình huống tiêu biểu' : 'Two selected cases'}</h2>
+      <h2>{vi ? 'Hai tình huống tiêu biểu' : 'Two representative cases'}</h2>
       {detail.cases.map((c, i) => <div key={i} className="detail-case">
         <div className="detail-case-head">
           <span className="detail-num">{vi ? 'Tình huống' : 'Case'} {pad(i + 1)}</span>

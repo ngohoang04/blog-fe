@@ -96,8 +96,8 @@ export const experience = [
       vi: 'Đồng hành cùng sinh viên về định hướng nghề nghiệp, lộ trình đại học (gồm chương trình liên kết với Pháp) và phỏng vấn; tư vấn cho chủ doanh nghiệp về marketing, phát triển kinh doanh, chiến lược khách hàng và quy trình làm việc với AI.',
     },
     points: {
-      en: ['10+ students and young learners mentored'],
-      vi: ['Hơn 10 sinh viên và bạn trẻ được hướng dẫn'],
+      en: ['10+ students and young learners mentored', '10+ business coaching and advisory engagements'],
+      vi: ['Hơn 10 sinh viên và bạn trẻ được hướng dẫn', 'Hơn 10 dự án coaching và tư vấn cho doanh nghiệp'],
     },
   },
 ];
@@ -148,11 +148,11 @@ export const projects = [
   {
     slug: 'advisory',
     tag: { en: 'Strategic advisory', vi: 'Tư vấn chiến lược' },
-    title: { en: 'Two business cases (anonymised)', vi: 'Hai tình huống tư vấn (ẩn danh)' },
-    meta: { en: 'Business coaching · Selected cases', vi: 'Coaching doanh nghiệp · Tình huống tiêu biểu' },
+    title: { en: 'Business advisory: 10+ engagements', vi: 'Tư vấn doanh nghiệp: hơn 10 dự án' },
+    meta: { en: 'Business coaching & strategic advisory · 2 featured cases, anonymised', vi: 'Coaching & tư vấn chiến lược · 2 tình huống tiêu biểu, đã ẩn danh' },
     challenge: { en: 'A multi-location entertainment business with a three-person marketing team; a health and wellness group spanning pharmacy, services, education and franchising.', vi: 'Một doanh nghiệp giải trí nhiều địa điểm với đội marketing ba người; một hệ sinh thái sức khoẻ gồm nhà thuốc, dịch vụ, đào tạo và nhượng quyền.' },
     work: { en: 'Restructured team roles and aligned marketing with sales KPIs; mapped brand roles and customer journeys so limited resources went where they had the most impact.', vi: 'Tái cấu trúc vai trò đội ngũ, gắn marketing với KPI bán hàng; xác định vai trò từng thương hiệu và hành trình khách hàng để nguồn lực hạn chế đặt đúng chỗ.' },
-    results: [],
+    results: [['10+', { en: 'advisory engagements', vi: 'doanh nghiệp đã tư vấn' }]],
   },
 ];
 

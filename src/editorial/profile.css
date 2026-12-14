@@ -200,3 +200,16 @@
 .editorial-site .detail-takeaway{padding:30px 24px;margin-top:50px}
 .editorial-site .detail-next{flex-direction:column;align-items:flex-start}
 .editorial-site .detail-next a{font-size:21px;text-align:left}}
+
+/* iOS / iPadOS Safari: aspect-ratio boxes inside flex columns can collapse or
+   stretch, and height:100% images then lose their size. Give each media box an
+   explicit ratio via padding and pin the image absolutely inside it. */
+.editorial-site .case-media{position:relative;flex:none;height:0;padding-top:62.5%;aspect-ratio:auto}
+.editorial-site .case-media>img,.editorial-site .case-media>a,.editorial-site .case-media>.case-placeholder{position:absolute;inset:0;width:100%;height:100%}
+.editorial-site .case-media>a>img{width:100%;height:100%}
+.editorial-site .case-featured .case-media{height:auto;padding-top:0;min-height:420px}
+.editorial-site .small-cover{flex:none;height:0;padding:56.25% 0 0;aspect-ratio:auto}
+.editorial-site .small-cover img{position:absolute;top:10px;left:10px;width:calc(100% - 20px);height:calc(100% - 20px)}
+.editorial-site .small-card{min-width:0}
+.editorial-site .case-card{min-width:0}
+@media(max-width:850px){.editorial-site .case-featured .case-media{min-height:0;height:0;padding-top:56.25%}}
