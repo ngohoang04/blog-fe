@@ -254,3 +254,11 @@
 .editorial-site .profile-side-photo{margin:40px 0 0}
 .editorial-site .profile-side-photo img{display:block;width:100%;height:auto}
 .editorial-site .profile-side-photo figcaption{margin-top:10px;font-size:12px;color:#596473}
+
+/* About: balance the two photo columns. On desktop the graduation photo
+   stretches to end level with the certificates image on the right. */
+@media(min-width:851px){
+  .editorial-site .profile-page .profile-split>div:first-child{display:flex;flex-direction:column}
+  .editorial-site .profile-page .profile-split>div:first-child .profile-side-photo{flex:1;display:flex;flex-direction:column;min-height:360px}
+  .editorial-site .profile-page .profile-split>div:first-child .profile-side-photo img{flex:1;min-height:0;height:100%;object-fit:cover;object-position:42% 50%}
+}
