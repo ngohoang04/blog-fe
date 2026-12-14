@@ -68,6 +68,10 @@ export default function AboutPage() {
       <div>
         <div className="eyebrow">{vi ? 'Chuyên môn' : 'Expertise'}</div>
         <ul className="profile-tags">{pick(expertise, language).map(x => <li key={x}>{x}</li>)}</ul>
+        {profile.sidePhoto && <figure className="profile-side-photo">
+          <img src={profile.sidePhoto.src} alt={pick(profile.sidePhoto.caption, language)} loading="lazy" />
+          <figcaption>{pick(profile.sidePhoto.caption, language)}</figcaption>
+        </figure>}
       </div>
       <div>
         <div className="eyebrow">{vi ? 'Học vấn' : 'Education'}</div>
