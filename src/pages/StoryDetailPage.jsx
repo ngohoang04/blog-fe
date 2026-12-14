@@ -112,6 +112,22 @@ const StoryDetailPage = () => {
     return formatDate(dateString);
   };
 
+  useEffect(() => {
+    if (!story) return;
+    const alt = story.originalLang && story.originalLang !== language && story.titleAlt;
+    const title = alt ? story.titleAlt : story.title;
+    const excerpt = (alt && story.excerptAlt) ? story.excerptAlt : story.excerpt;
+    const previousTitle = document.title;
+    document.title = `${title} | Vietnam Decoded`;
+    const meta = document.querySelector('meta[name="description"]');
+    const previousDescription = meta?.getAttribute('content');
+    if (meta && excerpt) meta.setAttribute('content', excerpt);
+    return () => {
+      document.title = previousTitle;
+      if (meta && previousDescription) meta.setAttribute('content', previousDescription);
+    };
+  }, [story, language]);
+
   if (loading) return <div className="container loading-state">{t('storyDetail.loading')}</div>;
   if (!story) return <div className="container error-state">{t('storyDetail.notFound')}</div>;
 

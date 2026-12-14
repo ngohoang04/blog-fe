@@ -55,7 +55,7 @@ export function EarlierWork() {
 export function EditorialFooter() {
   const { language } = useLanguage();
   return (
-<footer className="footer"><div className="shell"><div className="footgrid"><div><Link className="brand" to="/">{"VIETNAM DECODED"}</Link><p>{"Vietnamese stories, explored with curiosity."}<br />{"Written and edited by Ngô Cúc (Camille Ngo)."}</p></div><div><h4>{"Discover"}</h4><Link to="/">{"Home"}</Link><Link to="/stories">{"Stories"}</Link><Link to="/projects">{"Projects"}</Link></div><div><h4>{"Behind the stories"}</h4><Link to="/about">{"About Cúc"}</Link><Link to="/contact">{"Start a conversation ↗"}</Link><a href="/admin/login" target="_blank" rel="noopener">{"Current admin ↗"}</a></div></div><div className="footbottom"><span>© {new Date().getFullYear()} Vietnam Decoded · Ngô Cúc</span><span>{"Independent writing. Considered perspectives."}</span></div></div></footer>
+<footer className="footer"><div className="shell"><div className="footgrid"><div><Link className="brand" to="/">{"VIETNAM DECODED"}</Link><p>{"Vietnamese stories, explored with curiosity."}<br />{"Written and edited by Ngô Cúc (Camille Ngo)."}</p></div><div><h4>{"Discover"}</h4><Link to="/">{"Home"}</Link><Link to="/stories">{"Stories"}</Link><Link to="/projects">{"Projects"}</Link></div><div><h4>{"Behind the stories"}</h4><Link to="/about">{"About Cúc"}</Link><Link to="/contact">{"Start a conversation ↗"}</Link></div></div><div className="footbottom"><span>© {new Date().getFullYear()} Vietnam Decoded · Ngô Cúc</span><span>{"Independent writing. Considered perspectives."}</span></div></div></footer>
   );
 }
 

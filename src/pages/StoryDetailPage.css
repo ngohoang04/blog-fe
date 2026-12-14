@@ -102,6 +102,27 @@
   margin: 3rem 0 1.5rem;
 }
 
+.story-content-body h3 {
+  font-size: 1.35rem;
+  margin: 2.25rem 0 1rem;
+}
+
+.story-content-body ul,
+.story-content-body ol {
+  margin: 0 0 1.5rem;
+  padding-left: 1.4rem;
+}
+
+.story-content-body li {
+  margin-bottom: 0.6rem;
+}
+
+.story-content-body a {
+  color: #245CE6;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .story-content-body img {
   max-width: 100%;
   height: auto;
