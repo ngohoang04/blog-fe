@@ -3,6 +3,7 @@ import { FiMail, FiMapPin, FiLinkedin, FiInstagram } from 'react-icons/fi';
 import { useLanguage } from '../context/LanguageContext';
 import api from '../api/axios';
 import './ContactSection.css';
+import Arrow from '../editorial/Arrow';
 
 const ContactSection = () => {
   const { t } = useLanguage();
@@ -80,7 +81,7 @@ const ContactSection = () => {
             )}
             
             <button type="submit" className="btn-primary" disabled={status.type === 'loading'}>
-              {status.type === 'loading' ? t('contact.sending') : `${t('contact.send')} →`}
+              {status.type === 'loading' ? t('contact.sending') : <>{t('contact.send')} <Arrow direction="right" /></>}
             </button>
           </form>
         </div>

@@ -6,6 +6,7 @@ import { useCustomPortrait } from '../editorial/SiteImages';
 import { pick, profile, summary, highlights, experience, projects, education, certificates, expertise } from '../editorial/profile';
 import ProjectCard from '../editorial/ProjectCard';
 import '../editorial/profile.css';
+import Arrow from '../editorial/Arrow';
 
 function Portrait() {
   const saved = useCustomPortrait();
@@ -59,7 +60,7 @@ export default function AboutPage() {
     </section>
 
     <section className="shell profile-section">
-      <div className="profile-section-head profile-section-row"><div><div className="eyebrow">{vi ? 'Dự án tiêu biểu' : 'Selected work'}</div><h2>{vi ? 'Một vài việc mình tự hào.' : 'A few things I’m proud of.'}</h2></div><Link className="cta" to="/projects">{vi ? 'Xem tất cả dự án' : 'All projects'} <span>↗</span></Link></div>
+      <div className="profile-section-head profile-section-row"><div><div className="eyebrow">{vi ? 'Dự án tiêu biểu' : 'Selected work'}</div><h2>{vi ? 'Một vài việc mình tự hào.' : 'A few things I’m proud of.'}</h2></div><Link className="cta" to="/projects">{vi ? 'Xem tất cả dự án' : 'All projects'} <Arrow /></Link></div>
       <div className="case-grid">{projects.slice(0, 3).map(p => <ProjectCard key={p.title.en} project={p} language={language} compact />)}</div>
     </section>
 
@@ -83,7 +84,7 @@ export default function AboutPage() {
       <blockquote>{vi
         ? 'Công việc gợi ra câu hỏi. Viết giúp mình tìm hiểu chúng: những quyết định, động lực và bối cảnh địa phương phía sau một kết quả mà chúng ta nhìn thấy.'
         : 'Business gives me questions. Writing gives me room to explore them: the decisions, incentives and local circumstances behind a visible result.'}</blockquote>
-      <Link className="cta" to="/stories">{vi ? 'Đọc bài viết' : 'Read the journal'} <span>↗</span></Link>
+      <Link className="cta" to="/stories">{vi ? 'Đọc bài viết' : 'Read the journal'} <Arrow /></Link>
     </section>
   </div>;
 }

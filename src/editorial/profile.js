@@ -149,15 +149,6 @@ export const projects = [
     work: { en: 'Restructured team roles and aligned marketing with sales KPIs; mapped brand roles and customer journeys so limited resources went where they had the most impact.', vi: 'Tái cấu trúc vai trò đội ngũ, gắn marketing với KPI bán hàng; xác định vai trò từng thương hiệu và hành trình khách hàng để nguồn lực hạn chế đặt đúng chỗ.' },
     results: [],
   },
-  {
-    tag: { en: 'Academic', vi: 'Học thuật' },
-    image: '/images/projects/class-projects.jpg',
-    title: { en: 'Class projects, usually as team leader', vi: 'Dự án trên lớp, thường ở vai trò trưởng nhóm' },
-    meta: { en: 'Thuongmai University × Université de Rouen Normandie', vi: 'Đại học Thương mại × Université de Rouen Normandie' },
-    challenge: { en: 'Economic and import–export analysis (Vietnam–China), a zero-waste candle brand, new product development, market entry and local marketing, a consumer behaviour survey, and HR management at Samsung.', vi: 'Phân tích kinh tế và xuất nhập khẩu (Việt Nam – Trung Quốc), thương hiệu nến zero-waste, phát triển sản phẩm mới, thâm nhập và marketing địa phương, khảo sát hành vi người tiêu dùng, quản trị nhân sự tại Samsung.' },
-    work: null,
-    results: [['6', { en: 'highlighted projects', vi: 'dự án tiêu biểu' }], ['10+', { en: 'more across subjects', vi: 'dự án khác' }]],
-  },
 ];
 
 export const education = {
@@ -178,3 +169,58 @@ export const expertise = {
   en: ['Business operations & SOPs', 'Marketing strategy & campaigns', 'Community building', 'Content & video production', 'Market research & market entry', 'Mentoring & business advisory', 'AI tools & workflows'],
   vi: ['Vận hành & SOP', 'Chiến lược marketing & chiến dịch', 'Xây dựng cộng đồng', 'Sản xuất nội dung & video', 'Nghiên cứu & thâm nhập thị trường', 'Mentoring & tư vấn doanh nghiệp', 'Công cụ AI & quy trình'],
 };
+
+// Smaller academic projects, shown at the end of the Projects page. Slide
+// covers come from the author's own decks.
+export const smallProjects = [
+  {
+    image: '/images/projects/international-economy.jpg',
+    course: { en: 'International Business · 2024–25', vi: 'Kinh doanh quốc tế · 2024–25' },
+    title: { en: 'International Economy: Vietnam vs China', vi: 'Kinh tế quốc tế: Việt Nam và Trung Quốc' },
+    lead: true,
+    question: { en: 'How do Vietnam and China compare as trading economies?', vi: 'Việt Nam và Trung Quốc khác nhau thế nào khi là hai nền kinh tế thương mại?' },
+    approach: { en: 'Compared GDP and PPP, openness by sector since 2000, terms of trade, and the make-up and concentration of exports and imports, using WITS data.', vi: 'So sánh GDP, PPP, độ mở theo ngành từ năm 2000, tỷ lệ trao đổi thương mại, cơ cấu và mức tập trung xuất nhập khẩu, dựa trên dữ liệu WITS.' },
+    finding: { en: 'Vietnam’s exports lean on a few partners (three take half of export value); China’s are more diversified, which cushions it against shocks.', vi: 'Xuất khẩu của Việt Nam phụ thuộc vào ít đối tác (ba đối tác chiếm một nửa giá trị); Trung Quốc đa dạng hơn nên chống chịu cú sốc tốt hơn.' },
+  },
+  {
+    image: '/images/projects/relight-candles.jpg',
+    course: { en: 'Sustainable product · International Business', vi: 'Sản phẩm bền vững · Kinh doanh quốc tế' },
+    title: { en: 'ReLight Candles: the zero-waste shop', vi: 'ReLight Candles: cửa hàng zero-waste' },
+    lead: true,
+    question: { en: 'Can used cooking oil, a costly waste in Europe, become a product people want?', vi: 'Dầu ăn đã qua sử dụng, một loại rác thải tốn kém ở châu Âu, có thể thành sản phẩm người ta muốn mua không?' },
+    approach: { en: 'Built a pitch for scented candles made from recycled oil: collection bins with a points incentive, France as the first market, then the UK and Spain.', vi: 'Xây dựng bài pitch cho nến thơm làm từ dầu tái chế: thùng thu gom kèm tích điểm, Pháp là thị trường đầu tiên, sau đó Anh và Tây Ban Nha.' },
+    finding: { en: 'A full investor pitch with business model, fundraising plan and four-phase scaling timeline.', vi: 'Bộ pitch hoàn chỉnh cho nhà đầu tư: mô hình kinh doanh, kế hoạch gọi vốn và lộ trình mở rộng bốn giai đoạn.' },
+  },
+  {
+    image: '/images/projects/gluex.jpg',
+    course: { en: 'New product development · Marketing Strategy · 2024', vi: 'Phát triển sản phẩm mới · Chiến lược marketing · 2024' },
+    title: { en: 'Glue X: launching a luxury men’s fragrance', vi: 'Glue X: ra mắt nước hoa nam cao cấp' },
+    question: { en: 'Where and how should a new luxury men’s fragrance launch?', vi: 'Một dòng nước hoa nam cao cấp mới nên ra mắt ở đâu và như thế nào?' },
+    approach: { en: 'Compared luxury fragrance use among men in the Philippines, Singapore and Taiwan, then wrote the creative brief and integrated campaign for men aged 25–45.', vi: 'So sánh mức dùng nước hoa cao cấp của nam giới ở Philippines, Singapore và Đài Loan, rồi viết creative brief và chiến dịch tích hợp cho nam 25–45 tuổi.' },
+    finding: { en: 'A launch plan around “Ignite Your Presence”: events, direct marketing, PR, viral video and an influencer partnership.', vi: 'Kế hoạch ra mắt quanh thông điệp “Ignite Your Presence”: sự kiện, marketing trực tiếp, PR, video viral và hợp tác influencer.' },
+  },
+  {
+    image: '/images/projects/gaming-market-entry.jpg',
+    course: { en: 'Market entry · Marketing Management', vi: 'Thâm nhập thị trường · Quản trị marketing' },
+    title: { en: 'Gaming accessories: Vietnam or Thailand first?', vi: 'Phụ kiện gaming: Việt Nam hay Thái Lan trước?' },
+    question: { en: 'Which market should a gaming-accessory brand enter first, and how should it sell there?', vi: 'Thương hiệu phụ kiện gaming nên vào thị trường nào trước, và bán ở đó ra sao?' },
+    approach: { en: 'Compared ad channels, payment habits (e-wallets lead in Vietnam, bank transfer in Thailand), delivery expectations and competition in each market.', vi: 'So sánh kênh quảng cáo, thói quen thanh toán (ví điện tử dẫn đầu ở Việt Nam, chuyển khoản ở Thái Lan), kỳ vọng giao hàng và mức cạnh tranh ở mỗi nước.' },
+    finding: { en: 'Recommended Thailand first for game controllers: fewer competitors as the console segment shrinks, while gaming overall keeps growing.', vi: 'Đề xuất vào Thái Lan trước với tay cầm chơi game: ít đối thủ hơn khi mảng console thu hẹp, trong khi gaming nói chung vẫn tăng.' },
+  },
+  {
+    image: '/images/projects/survey-report.jpg',
+    course: { en: 'Data & consumer behaviour · 2024', vi: 'Dữ liệu & hành vi người tiêu dùng · 2024' },
+    title: { en: 'School bus service: a parent satisfaction survey', vi: 'Dịch vụ xe đưa đón: khảo sát mức hài lòng của phụ huynh' },
+    question: { en: 'What do parents think of a school bus service, and where should it improve first?', vi: 'Phụ huynh đánh giá dịch vụ xe đưa đón ra sao, và nên cải thiện điểm nào trước?' },
+    approach: { en: 'Surveyed 41 parents on safety, punctuality, communication, routes and the no-eating rule, then broke results down by family size.', vi: 'Khảo sát 41 phụ huynh về an toàn, đúng giờ, giao tiếp, lộ trình và quy định không ăn trên xe, rồi phân tích theo số con trong gia đình.' },
+    finding: { en: '41.5% of parents reported problems with staff communication and the same share with routes. Recommended real-time GPS updates, staff training and route changes.', vi: '41,5% phụ huynh gặp vấn đề về giao tiếp của nhân viên và cũng chừng ấy về lộ trình. Đề xuất cập nhật GPS theo thời gian thực, đào tạo nhân viên và điều chỉnh tuyến.' },
+  },
+  {
+    image: '/images/projects/samsung-hr.jpg',
+    course: { en: 'Human resource management · Strategic Management', vi: 'Quản trị nhân lực · Quản trị chiến lược' },
+    title: { en: 'How Samsung Vietnam recruits', vi: 'Samsung Việt Nam tuyển dụng như thế nào' },
+    question: { en: 'What makes Samsung’s recruitment work at scale, and where does it fall short?', vi: 'Điều gì giúp Samsung tuyển dụng hiệu quả ở quy mô lớn, và họ còn hạn chế ở đâu?' },
+    approach: { en: 'Mapped the process from application and the GSAT aptitude test to interviews, health checks and training, then weighed its strengths and limits.', vi: 'Mô tả quy trình từ nộp hồ sơ, bài thi năng lực GSAT đến phỏng vấn, khám sức khoẻ và đào tạo, rồi đánh giá điểm mạnh và hạn chế.' },
+    finding: { en: 'A strong employer brand and transparent process, held back by a long, rigid screening; proposed vocational partnerships and deeper training.', vi: 'Thương hiệu nhà tuyển dụng mạnh, quy trình minh bạch, nhưng sàng lọc dài và cứng nhắc; đề xuất liên kết đào tạo nghề và chương trình đào tạo sâu hơn.' },
+  },
+];
