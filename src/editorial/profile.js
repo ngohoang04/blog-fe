@@ -150,6 +150,15 @@ export const projects = [
     results: [['17/20', { en: 'highest in the major', vi: 'cao nhất chuyên ngành' }]],
   },
   {
+    tag: { en: 'Marketing · Sales · Community', vi: 'Marketing · Bán hàng · Cộng đồng' },
+    slug: 'ec-inspride',
+    title: { en: 'EC Inspride: three years across the full funnel', vi: 'EC Inspride: ba năm đi trọn phễu khách hàng' },
+    meta: { en: 'Remote Marketing & Sales Associate · Oct 2022 – Dec 2025', vi: 'Marketing & Sales (làm việc từ xa) · 10/2022 – 12/2025' },
+    challenge: { en: 'Help a CEFR-standard English centre reach students and working professionals online, then turn their interest into enrolments.', vi: 'Giúp một trung tâm tiếng Anh chuẩn CEFR tiếp cận học sinh, sinh viên và người đi làm trên mạng, rồi biến sự quan tâm thành đăng ký học.' },
+    work: { en: 'Planned seasonal campaigns, created content, managed two Facebook communities, advised prospective students through enrolment and reported on what worked.', vi: 'Lên kế hoạch chiến dịch theo mùa, sản xuất nội dung, quản lý hai cộng đồng Facebook, tư vấn học viên đến khi đăng ký và báo cáo hiệu quả.' },
+    results: [['10,000+', { en: 'community members', vi: 'thành viên cộng đồng' }], ['2', { en: 'Facebook communities', vi: 'cộng đồng Facebook' }], ['3+ yrs', { en: 'marketing & sales', vi: 'marketing & bán hàng' }]],
+  },
+  {
     slug: 'advisory',
     tag: { en: 'Strategic advisory', vi: 'Tư vấn chiến lược' },
     title: { en: 'Business advisory: 10+ engagements', vi: 'Tư vấn doanh nghiệp: hơn 10 dự án' },

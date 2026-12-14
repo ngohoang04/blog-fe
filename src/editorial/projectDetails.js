@@ -101,6 +101,29 @@ export const projectDetails = {
     takeaway: { en: 'I came in wanting to see how a large media organisation really works behind the scenes. I learned that good work is not only about completing your tasks. It is about seeing the bigger picture, working with different people and learning from every experience along the way.', vi: 'Mình đến với mong muốn xem một tổ chức truyền thông lớn vận hành thế nào phía sau. Mình học được rằng làm tốt không chỉ là hoàn thành nhiệm vụ, mà là nhìn được bức tranh lớn, làm việc với nhiều người khác nhau và học từ mọi trải nghiệm.' },
   },
 
+  'ec-inspride': {
+    intro: {
+      en: 'EC Inspride (ECI International Education Company Limited) is a CEFR-standard English language centre serving students and working professionals who want structured English learning and internationally recognised qualifications. I worked with the centre remotely for more than three years, from October 2022 to December 2025, alongside my studies and my other projects.',
+      vi: 'EC Inspride (Công ty TNHH Giáo dục Quốc tế ECI) là trung tâm tiếng Anh chuẩn CEFR, dành cho học sinh, sinh viên và người đi làm muốn học tiếng Anh bài bản và lấy chứng chỉ quốc tế. Mình làm việc từ xa với trung tâm hơn ba năm, từ 10/2022 đến 12/2025, song song với việc học và các dự án khác.',
+    },
+    stepsTitle: { en: 'The full funnel I worked across', vi: 'Trọn phễu khách hàng mình đã làm' },
+    steps: [
+      { label: { en: 'Awareness & content', vi: 'Nhận biết & nội dung' }, text: { en: 'Created posts, articles and multimedia content to promote programmes and build brand awareness.', vi: 'Viết bài, sản xuất nội dung đa phương tiện để giới thiệu khoá học và xây dựng nhận diện thương hiệu.' } },
+      { label: { en: 'Community', vi: 'Cộng đồng' }, text: { en: 'Kept two Facebook learning communities active and helpful, so prospective students had a reason to stay.', vi: 'Giữ hai cộng đồng học tập trên Facebook luôn sôi nổi và hữu ích, để người quan tâm có lý do ở lại.' } },
+      { label: { en: 'Consultation', vi: 'Tư vấn' }, text: { en: 'Answered enquiries and advised prospective students on the course that fitted their level and goals.', vi: 'Trả lời câu hỏi và tư vấn cho học viên tiềm năng khoá học phù hợp với trình độ và mục tiêu.' } },
+      { label: { en: 'Conversion', vi: 'Chuyển đổi' }, text: { en: 'Guided leads through the enrolment journey, from first message to sign-up, to support conversion and revenue.', vi: 'Đồng hành cùng khách hàng tiềm năng qua cả hành trình đăng ký, từ tin nhắn đầu tiên đến khi đóng học phí.' } },
+    ],
+    pillarsTitle: { en: 'What I did', vi: 'Những việc mình đã làm' },
+    pillars: [
+      { title: { en: 'Seasonal campaigns', vi: 'Chiến dịch theo mùa' }, motto: { en: 'Planned and ran integrated campaigns for Back to School, Tết, International Women’s Day and national holidays.', vi: 'Lên kế hoạch và triển khai chiến dịch tích hợp cho mùa tựu trường, Tết, Quốc tế Phụ nữ và các ngày lễ.' } },
+      { title: { en: 'Community management', vi: 'Quản lý cộng đồng' }, motto: { en: 'Managed and grew two Facebook communities to 10,000+ combined members, keeping engagement healthy.', vi: 'Quản lý và phát triển hai cộng đồng Facebook lên hơn 10.000 thành viên, giữ tương tác đều và lành mạnh.' } },
+      { title: { en: 'Content & brand', vi: 'Nội dung & thương hiệu' }, motto: { en: 'Wrote and produced content that promoted programmes, strengthened the brand and nurtured prospective students.', vi: 'Viết và sản xuất nội dung giới thiệu chương trình, củng cố thương hiệu và nuôi dưỡng học viên tiềm năng.' } },
+      { title: { en: 'Performance reporting', vi: 'Báo cáo hiệu quả' }, motto: { en: 'Tracked campaign results and prepared reports, using the insights to improve the next campaign.', vi: 'Theo dõi kết quả chiến dịch, làm báo cáo và dùng các insight đó để cải thiện chiến dịch tiếp theo.' } },
+    ],
+    impact: [['10,000+', { en: 'combined community members', vi: 'thành viên trong hai cộng đồng' }], ['2', { en: 'Facebook communities managed', vi: 'cộng đồng Facebook quản lý' }], ['3+', { en: 'years in marketing & sales', vi: 'năm làm marketing & bán hàng' }]],
+    takeawayLabel: { en: 'From my performance assessment by the director', vi: 'Trích đánh giá của giám đốc trung tâm' },
+    takeaway: { en: '“She could craft engaging content one day and pull together a performance report the next, adapting naturally to whatever the task required.”', vi: '“Hôm nay cô ấy có thể viết nội dung cuốn hút, hôm sau đã tổng hợp xong báo cáo hiệu quả, thích nghi rất tự nhiên với bất cứ việc gì được giao.”' },
+  },
   advisory: {
     intro: {
       en: 'I have worked on more than ten coaching and strategic advisory engagements with entrepreneurs and small business owners. Four of them are shown here as representative cases. Client identities and sensitive business information are anonymised.',
