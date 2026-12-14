@@ -15,7 +15,7 @@ export const profile = {
   // Certificates collage shown under Certificates & recognition on About.
   certificatesImage: {
     src: '/images/certificates-recognition.jpg',
-    caption: { en: 'Certificates and recognition, from my Experience Portfolio (2026). Personal details blurred.', vi: 'Chứng chỉ và ghi nhận, trích từ Experience Portfolio (2026). Thông tin cá nhân đã được làm mờ.' },
+    caption: { en: 'From my Experience Portfolio (2026). Personal details blurred.', vi: 'Trích Experience Portfolio (2026). Thông tin cá nhân đã làm mờ.' },
   },
   sidePhoto: {
     src: '/images/ngo-thi-cuc-graduation.jpg',
