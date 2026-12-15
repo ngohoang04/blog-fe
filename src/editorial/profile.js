@@ -39,7 +39,7 @@ export const summary = {
 };
 
 export const highlights = [
-  { value: '1K+', label: { en: 'Students reached at Run By Linh', vi: 'Học viên tiếp cận tại Run By Linh' } },
+  { value: '2,000+', label: { en: 'Learners trained at Run By Linh', vi: 'Học viên đã đào tạo tại Run By Linh' } },
   { value: '50+', label: { en: 'Events organised and run', vi: 'Sự kiện tổ chức và vận hành' } },
   { value: '10,000+', label: { en: 'Community members managed', vi: 'Thành viên cộng đồng quản lý' } },
   { value: '#1', label: { en: 'Valedictorian of my major, 2025', vi: 'Thủ khoa chuyên ngành, 2025' } },
@@ -55,8 +55,8 @@ export const experience = [
       vi: 'Từ một trong những học viên đầu tiên, mình được mời trở thành đồng sáng lập, COO và cổ đông. Phụ trách phát triển kinh doanh, vận hành và quan hệ khách hàng tại công ty đào tạo và tư vấn marketing cho sinh viên, người đi làm và chủ doanh nghiệp.',
     },
     points: {
-      en: ['Built and documented SOPs; centralised information and project management', '1K+ students reached, 50+ events, 10+ active learning groups', '60% repeat rate from returning students and clients; 4.9/5 community rating'],
-      vi: ['Xây dựng và chuẩn hoá SOP; tập trung thông tin và quản lý dự án', 'Tiếp cận hơn 1.000 học viên, hơn 50 sự kiện, hơn 10 nhóm học tập', 'Tỷ lệ quay lại 60% từ học viên và khách hàng; đánh giá cộng đồng 4,9/5'],
+      en: ['Built and documented SOPs; centralised information and project management', '2,000+ learners trained, 50+ events, 10+ active learning groups', '60% repeat rate from returning students and clients; 4.9/5 community rating'],
+      vi: ['Xây dựng và chuẩn hoá SOP; tập trung thông tin và quản lý dự án', 'Đào tạo hơn 2.000 học viên, hơn 50 sự kiện, hơn 10 nhóm học tập', 'Tỷ lệ quay lại 60% từ học viên và khách hàng; đánh giá cộng đồng 4,9/5'],
     },
   },
   {
@@ -125,7 +125,7 @@ export const projects = [
     meta: { en: 'Co-founder & COO · 2024 – present', vi: 'Đồng sáng lập & COO · 2024 – nay' },
     challenge: { en: 'Operations were manual, information was scattered across tools, and teams lacked clear workflows and ownership.', vi: 'Vận hành thủ công, thông tin rải rác trên nhiều công cụ, đội ngũ thiếu quy trình và phân công rõ ràng.' },
     work: { en: 'Built and documented SOPs, centralised information and project management, and coordinated cross-team workflows.', vi: 'Xây dựng và chuẩn hoá SOP, tập trung thông tin và quản lý dự án, điều phối quy trình giữa các nhóm.' },
-    results: [['1K+', { en: 'students', vi: 'học viên' }], ['60%', { en: 'repeat rate', vi: 'tỷ lệ quay lại' }], ['4.9/5', { en: 'community rating', vi: 'đánh giá' }]],
+    results: [['2,000+', { en: 'learners trained', vi: 'học viên đã đào tạo' }], ['60%', { en: 'repeat rate', vi: 'tỷ lệ quay lại' }], ['4.9/5', { en: 'community rating', vi: 'đánh giá' }]],
   },
   {
     tag: { en: 'Media · Content', vi: 'Truyền thông · Nội dung' },
