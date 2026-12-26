@@ -185,14 +185,19 @@ export const education = {
   degree: { en: 'Bachelor’s in International Business, 2025', vi: 'Cử nhân Kinh doanh quốc tế, 2025' },
   school: { en: 'Thuongmai University × Université de Rouen Normandie (France), joint programme · Major: International Trade Negotiation', vi: 'Chương trình liên kết Đại học Thương mại × Université de Rouen Normandie (Pháp) · Chuyên ngành: Đàm phán thương mại quốc tế' },
   honours: {
-    en: ['Valedictorian: highest graduating result in the major, 16.395/20', 'The only graduate in the major that year awarded the French “Très Bien” classification', 'Internship thesis defence 17/20, highest in the cohort', 'Administrative class representative'],
-    vi: ['Thủ khoa: kết quả tốt nghiệp cao nhất chuyên ngành, 16,395/20', 'Sinh viên duy nhất của chuyên ngành năm đó đạt xếp loại “Très Bien” của Pháp', 'Bảo vệ khoá luận thực tập 17/20, cao nhất khoá', 'Lớp trưởng'],
+    en: ['Valedictorian: highest graduating result in the major, 16.395/20 (GPA 3.809/4.00)', 'The only graduate in the major that year awarded the French “Très Bien” classification', 'Internship thesis defence 17/20, highest in the cohort', 'Administrative class representative'],
+    vi: ['Thủ khoa: kết quả tốt nghiệp cao nhất chuyên ngành, 16,395/20 (GPA 3,809/4,00)', 'Sinh viên duy nhất của chuyên ngành năm đó đạt xếp loại “Très Bien” của Pháp', 'Bảo vệ khoá luận thực tập 17/20, cao nhất khoá', 'Lớp trưởng'],
   },
 };
 
+export const research = {
+  en: ['Digital transformation in Hanoi SMEs, a survey of 742 firms · Co-author · Tạp chí Kinh tế - Tài chính, August 2026', 'Why out-of-province students switch to electric motorbikes, a survey of 245 students · First author · Tạp chí Kinh tế - Tài chính, September 2026', 'Digital communication and creative goods exports in ASEAN+3, 13 countries, 2005–2024 · Co-author · Tạp chí Kinh tế - Tài chính, November 2026'],
+  vi: ['Chuyển đổi số ở doanh nghiệp nhỏ và vừa tại Hà Nội, khảo sát 742 doanh nghiệp · Đồng tác giả · Tạp chí Kinh tế - Tài chính, 8/2026', 'Vì sao sinh viên ngoại tỉnh chuyển sang xe máy điện, khảo sát 245 sinh viên · Tác giả chính · Tạp chí Kinh tế - Tài chính, 9/2026', 'Truyền thông số và xuất khẩu hàng hoá sáng tạo ở ASEAN+3, 13 quốc gia, 2005–2024 · Đồng tác giả · Tạp chí Kinh tế - Tài chính, 11/2026'],
+};
+
 export const certificates = {
-  en: ['AI & Digital Transformation in Government · University of Oxford · UNESCO', 'Project Management Fundamentals · 2026', 'Recognition for Outstanding Project Quality · MCTimes', '2nd Prize, Provincial Science & Engineering Competition · Thai Binh, 2018', 'Reading Culture Ambassador · Consolation Prize, Thai Binh, 2022'],
-  vi: ['AI & Digital Transformation in Government · Đại học Oxford · UNESCO', 'Project Management Fundamentals · 2026', 'Ghi nhận chất lượng dự án xuất sắc · MCTimes', 'Giải Nhì Cuộc thi Khoa học kỹ thuật cấp tỉnh · Thái Bình, 2018', 'Đại sứ Văn hoá đọc · Giải Khuyến khích tỉnh Thái Bình, 2022'],
+  en: ['AI & Digital Transformation in Government · University of Oxford · UNESCO', 'Project Management Fundamentals · 2026', 'Award for excellence in project execution and quality of the MCTimes project · MCT Club (MC Club, Thuongmai University)', '2nd Prize, Provincial Science & Engineering Competition · Thai Binh, 2018', 'Reading Culture Ambassador · Consolation Prize, Thai Binh, 2022'],
+  vi: ['AI & Digital Transformation in Government · Đại học Oxford · UNESCO', 'Project Management Fundamentals · 2026', 'Ghi nhận xuất sắc về triển khai và chất lượng dự án MCTimes · CLB MCT (CLB MC, Đại học Thương mại)', 'Giải Nhì Cuộc thi Khoa học kỹ thuật cấp tỉnh · Thái Bình, 2018', 'Đại sứ Văn hoá đọc · Giải Khuyến khích tỉnh Thái Bình, 2022'],
 };
 
 export const expertise = {
