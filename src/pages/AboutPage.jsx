@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { FiMail, FiPhone, FiLinkedin, FiInstagram, FiFacebook, FiMapPin, FiArrowUpRight } from 'react-icons/fi';
 import { useLanguage } from '../context/LanguageContext';
 import { useCustomPortrait } from '../editorial/SiteImages';
-import { pick, profile, summary, highlights, experience, projects, education, certificates, expertise } from '../editorial/profile';
+import { pick, profile, summary, highlights, experience, projects, education, research, certificates, expertise } from '../editorial/profile';
 import ProjectCard from '../editorial/ProjectCard';
 import '../editorial/profile.css';
 import Arrow from '../editorial/Arrow';
@@ -79,6 +79,8 @@ export default function AboutPage() {
         <h3 className="profile-degree">{pick(education.degree, language)}</h3>
         <p className="profile-school">{pick(education.school, language)}</p>
         <ul className="profile-points">{pick(education.honours, language).map(x => <li key={x}>{x}</li>)}</ul>
+        <div className="eyebrow profile-subhead">{vi ? 'Bài nghiên cứu đã đăng (2026)' : 'Published research (2026)'}</div>
+        <ul className="profile-points">{pick(research, language).map(x => <li key={x}>{x}</li>)}</ul>
         <div className="eyebrow profile-subhead">{vi ? 'Chứng chỉ & giải thưởng' : 'Certificates & recognition'}</div>
         <ul className="profile-points">{pick(certificates, language).map(x => <li key={x}>{x}</li>)}</ul>
         {profile.certificatesImage && <figure className="profile-side-photo profile-cert-photo">
