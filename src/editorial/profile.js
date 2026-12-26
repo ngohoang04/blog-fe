@@ -94,8 +94,8 @@ export const experience = [
       vi: 'Sáng lập dự án truyền thông sinh viên về thời sự, vấn đề xã hội và góc nhìn người trẻ, với quy trình biên tập đặt sự chính xác lên đầu, từ chọn chủ đề đến xuất bản.',
     },
     points: {
-      en: ['12 videos, 20K+ peak reach, +52% page growth', '~500 club sign-ups, the highest in the club’s history'],
-      vi: ['12 video, lượt tiếp cận cao nhất hơn 20.000, trang tăng trưởng 52%', 'Gần 500 lượt đăng ký CLB, cao nhất trong lịch sử CLB'],
+      en: ['11 videos, 20K+ peak reach, +52% page growth', '~500 club sign-ups, the highest in the club’s history'],
+      vi: ['11 video, lượt tiếp cận cao nhất hơn 20.000, trang tăng trưởng 52%', 'Gần 500 lượt đăng ký CLB, cao nhất trong lịch sử CLB'],
     },
   },
   {
